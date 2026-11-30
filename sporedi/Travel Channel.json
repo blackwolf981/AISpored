@@ -1,442 +1,10 @@
 {
   "kanal": "Travel Channel",
   "ch_ext_id": "travel-channel",
-  "posodobljeno": "2026-11-29 20:41",
-  "od": "2026-11-22",
-  "do": "2026-12-06",
+  "posodobljeno": "2026-11-30 12:26",
+  "od": "2026-11-23",
+  "do": "2026-12-07",
   "oddaje": [
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "00:00",
-      "cas_konec": "01:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S6E1 - Super vožnje z motorjem: Otok Man",
-      "naslov_orig": "S6E1 - World's Greatest Motorcycle Rides: The Isle of Man TT",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Na otoku Isle of Man je doma najbolj slavna cestna dirka na svetu: Isle of Man TT.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/ef/6/c/ef6cecfb-c6cb-4935-b0e5-bbdf0489f308.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770101"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "01:00",
-      "cas_konec": "02:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S7E1 - Super vožnje z motorjem: Nova Zelandija, 1. del",
-      "naslov_orig": "S7E1 - World's Greatest Motorcycle Rides: New Zealand - Part 1",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Henry Cole tokratno potovanje začne na dveh kolesih v Aucklandu na Severnem otoku. Nato pa nadaljuje po zraku in po morju, da bi spoznal čim več presenetljive novozelandske pokrajine, znamenite po vsem svetu.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/05/5/a/055adbac-2811-47d5-9b73-e177bc1fefa6.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770095"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "02:00",
-      "cas_konec": "03:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S7E2 - Super vožnje z motorjem: Nova Zelandija, 2. del",
-      "naslov_orig": "S7E2 - World's Greatest Motorcycle Rides: New Zealand - Part 2",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Henry potuje po Severnem in Južnem otoku ter odkrije, da ima vsaj nekaj skupnega s Kiviji: tudi Novozelandci obožujejo motorje.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/7/5/bc75a391-5706-478a-9148-b4bae2c5863c.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770085"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "03:00",
-      "cas_konec": "04:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E1 - Pogrešani Douglas",
-      "naslov_orig": "S1E1 - The Alaska Triangle: The Secrets of Mount Hayes",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "misterij"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Strokovnjaki preverijo, ali je meddimenzionalni portal v aljaškem trikotniku kriv za izginotje letala leta 1950 s 44 člani vojaškega osebja.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/98/2/e/982ed1f7-b98c-40e4-b357-17fc026c1fd6.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770098"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "04:00",
-      "cas_konec": "05:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E3 - Aljaška pošast Loch Ness",
-      "naslov_orig": "S1E3 - The Alaska Triangle: The Missing Douglas",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Kriptozoolog preiskuje poročila o morski pošasti na Aljaski. V pomoč so mu pričevanja očividcev in še neobjavljeni video dokazi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/11/5/6/1156489c-24aa-496e-9200-fd5bd485434d.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770087"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "05:00",
-      "cas_konec": "06:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E5 - Preganjani in prekletstvo Kushtake",
-      "naslov_orig": "S1E5 - The Alaska Triangle: The Alaskan Loch Ness Monster",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Hotelske goste domnevno napada agresivni duh. Je poleg tega nebodigatreba, ki spreminja obliko, odgovoren za več tisoč ugrabitev v aljaškem trikotniku?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c7/3/6/c7369dc6-34eb-483f-ac68-387dd3a9426a.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174770092"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "06:00",
-      "cas_konec": "07:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E4 - Nasini nepojasnjeni dosjeji: Zlata mrzlica med zvezdami",
-      "naslov_orig": "S1E4 - NASA's Unexplained Files: Interstellar Gold Rush",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2014",
-      "starostna_omejitev": "",
-      "opis": "Oddaljeni planet razkriva dokaze, da bi utegnil imeti Zemlji podobno atmosfero. Skrivnostna bleščeča svetloba namiguje na nemogoče - atmosfero na Luni.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f3/6/e/f36ea3ff-82bd-4dce-a7a8-12b421681eba.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771211"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "07:00",
-      "cas_konec": "08:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E8 - Let 1628 in ptič gromovnik",
-      "naslov_orig": "S1E8 - The Alaska Triangle: The Alaskan Titanic",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Nad Aljasko se odvije skrivnostni incident z NLP-jem, ko neznano leteče plovilo zasleduje letalo Boeing 747. Domačini sumijo, da njihovo nebo preletava pošastna ptica.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/03/b/e/03be968c-a815-44b7-aa46-a37151e9b8e4.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771105"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "08:00",
-      "cas_konec": "09:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E10 - Velika noga Aljaske",
-      "naslov_orig": "S1E10 - The Alaska Triangle: Flight 1628 and Thunderbird",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "18+",
-      "opis": "Kriptozoolog išče znanstvene dokaze o Veliki nogi v odmaknjeni aljaški divjini. Strokovnjaki preiščejo skrivnostni energijski vrtinec, ki ga povezujejo s številnimi izginotji.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/88/a/b/88ab22e0-fa26-4501-a070-eb10be263b94.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771113"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "09:00",
-      "cas_konec": "10:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E1 - Temačna piramida",
-      "naslov_orig": "S2E1 - The Alaska Triangle: The Dark Pyramid and Violent Nature",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "V skrivnem vladnem poslopju sredi divjine naj bi skrivali zunajzemeljsko piramido. Ali nenavadne sile v Aljaškem trikotniku povzročajo napadalnost divjih živali?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a2/a/4/a2a4b303-22ff-4795-b2c6-3da785324ab0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771112"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "10:00",
-      "cas_konec": "11:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E4 - Skrivnosti pogrešanih: Prepovedano mesto zlata",
-      "naslov_orig": "S1E4 - Mysteries of the Missing: Forbidden City of Gold",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Sodobna tehnologija razkriva izgubljena mesta sredi neprijazne džungle. Ali lahko to privede do odkritja mitičnega mesta El Dorado?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/96/9/a/969a2546-81cc-4947-9979-5e4ee20a24a0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771107"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "11:00",
-      "cas_konec": "12:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E5 - Skrivnosti pogrešanih: Prekletstvo Bermudskega trikotnika",
-      "naslov_orig": "S1E5 - Mysteries of the Missing: Curse of the Bermuda Triangle",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Potem ko je v Bermudskem trikotniku izginilo pet letal, znanost kaže na nenavadno geološko silo. In sateliti nam bodo razkrili izgubljena plemena Amazonije.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3a/3/0/3a30c3b4-2828-40df-8cdd-a052324d3dc0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771104"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "12:00",
-      "cas_konec": "13:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E6 - Skrivnosti pogrešanih: Izgubljena kolonija Roanoke",
-      "naslov_orig": "S1E6 - Mysteries of the Missing: Lost Colony of Roanoke",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Kolonija Roanoke je izginila brez sledi in stoletja kasneje še vedno velja za eno največjih nerešenih skrivnosti v zgodovini. Ali lahko novi dokazi posvetijo luč na njeno usodo?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b8/e/2/b8e25c60-e00d-4d78-877b-f244eff10ed1.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771210"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "13:00",
-      "cas_konec": "14:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E2 - Skrivnosti pogrešanih: Atlantida: izgubljeni dokazi",
-      "naslov_orig": "S1E2 - Mysteries of the Missing: Atlantis: The Lost Evidence",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Atlantida je eden najbolj znanih primerov izginotja. Ali lahko sodobna tehnologija po več tisoč letih končno reši to starodavno skrivnost?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/15/5/e/155ece70-2572-464e-a252-5554ef78a2ec.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771212"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "14:00",
-      "cas_konec": "15:00",
-      "trajanje": "60 min",
-      "naslov_sl": "Gradnja samozadostnih hiš: Reka Yellowstone",
-      "naslov_orig": "Building Off the Grid: Alaska Range: Yellowstone River",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2016",
-      "starostna_omejitev": "",
-      "opis": "Družina Lighthiser se loti gradnje svojega sanjskega doma s pogledom na reko Yellowstone. Spremljajte te aktiviste in pustolovce, kako se bojujejo z naravnimi silami pri gradnji superučinkovite hiše.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/c/a/61ca48f3-3680-4d05-9afe-e3a0679adfed.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771109"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "15:00",
-      "cas_konec": "16:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E1 - Graditelji skednjev: Skrivna hiška iz hlodov v Abingdonu",
-      "naslov_orig": "S2E1 - Barnwood Builders: The Abingdon Secret Log House",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Fantje so na delu na zapuščeni hiški iz hlodov, kjer se želijo dokopati do ročno izklesanih hlodov, ki bi jih lahko rešili.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771213"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "16:00",
-      "cas_konec": "17:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E9 - Pobegli duh",
-      "naslov_orig": "S2E9 - The Holzer Files: Final Word",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "18+",
-      "opis": "Ekipa za svojo prvo preiskavo nadnaravnih pojavov obišče dvorec v Virginiji. Poiskati želijo duh ženske, ki naj bi strašila naokoli.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4d/c/a/4dca19d6-3f8a-4679-a94e-7d4c5bb27269.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771117"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "17:00",
-      "cas_konec": "18:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E10 - Starodavno zlo",
-      "naslov_orig": "S2E10 - The Holzer Files: Forever Home",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Hans Holzer je v svoji karieri že neštetokrat obiskal Mystery Hill. Ekipa je v zvezni državi New Hampshire in želi razkriti temačne skrivnosti, ki jih skriva vrh hriba.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2e/4/8/2e487176-8d2b-4c64-9ddb-8e17742e6ce0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771207"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "18:00",
-      "cas_konec": "19:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E5 - Vražja plantaža",
-      "naslov_orig": "S2E5 - Ghost Nation: Demonic Plantation",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Ekipa se odpravi v Južno Karolino, da bi raziskali govorice o demonih, ki naj bi strašili na 200 let stari plantaži. Kakšno odkritje jih bo pričakalo na njihovi odpravi?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/08/7/f/087f5fc1-3b3f-45f6-8180-794c64bca6bd.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771118"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "19:00",
-      "cas_konec": "20:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E6 - Prikazen kirurga",
-      "naslov_orig": "S2E6 - Ghost Nation: Spectre of the Surgeon",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Ekipa se odpravi v Severno Karolino, da bi raziskali vest o nadnaravnih pojavih. Par se zaradi strašljivih prikazov boji za varnost svojega še nerojenega dojenčka.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f8/c/0/f8c04265-7531-4e4e-98fd-98f0aecf5155.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771119"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "20:00",
-      "cas_konec": "21:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S6E6 - Ladja duhov z Velikih jezer",
-      "naslov_orig": "S6E6 - Expedition Unknown: Cracking the Secret",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "zabava"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Josh Gates se poda v zloglasno divje vode jezera Huron, da bi našel izgubljeno razbitino.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b8/1/e/b81e19cd-e2b1-4cfb-a902-7e31e5f97a19.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771115"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "21:00",
-      "cas_konec": "22:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E1 - Možje v črnem",
-      "naslov_orig": "S1E1 - Aliens In Alaska: Nightmare Below Zero",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "12+",
-      "opis": "Preiskava opaženih neznanih letečih predmetov, domnevnih ugrabitev in bližnjih srečanj z nezemljani po celotni divjini Aljaske.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/74/1/e/741e78a6-3c5b-4b1c-8779-b0d06794ea5b.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771110"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "22:00",
-      "cas_konec": "23:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E2 - Načrt poleta nezemljanov",
-      "naslov_orig": "S1E2 - Aliens In Alaska: Men in Black",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "12+",
-      "opis": "Preiskava opaženih neznanih letečih predmetov, domnevnih ugrabitev in bližnjih srečanj z nezemljani po celotni divjini Aljaske.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/df/3/b/df3b2a91-2dd5-4f87-a241-95c5bc87b028.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771208"
-    },
-    {
-      "datum": "2026-11-22",
-      "dan": "Nedelja",
-      "cas": "23:00",
-      "cas_konec": "00:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S6E7 - Legenda o kristalni lobanji",
-      "naslov_orig": "S6E7 - Expedition Unknown: The Hunt for Our Ancient Ancestors",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Josh Gates odkriva skrivnosti legendarne kristalne lobanje Mitchell-Hedgesovih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/8a/c/8/8ac87f75-1956-4705-b5be-efc62bc3d12a.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1174771116"
-    },
     {
       "datum": "2026-11-23",
       "dan": "Ponedeljek",
@@ -868,420 +436,6 @@
       "opis": "Po šokantnem odkritju med koruznimi nasadi v okrožju Jackson v Zahodni Virginiji ekipa AIMS nadaljuje iskanje resnice o skrivnostnih ženskah Waya.",
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/0/e/c10ebe9e-5588-4b4a-afc3-0e7707ee4829.jpg",
       "show_id": "CUP_IECOM_TRAVEL_1174772282"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "00:00",
-      "cas_konec": "01:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E4 - Najstrašnejši kraji v Ameriki: Nemirni mrtveci",
-      "naslov_orig": "S2E4 - Most Terrifying Places in America: Restless Dead",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2018",
-      "starostna_omejitev": "12+",
-      "opis": "Od nekdanje umobolnice, v kateri so izvajali poskuse na žrtvah, do odročne postojanke, kjer je zaničevana žena umorila svojega moža, ne zamudite teh grozljivih zgodb.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/be/4/a/be4a099c-f030-4bf9-93e8-a77541782099.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181136371"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "01:00",
-      "cas_konec": "02:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S3E13 - Skrivnostna odprava: Izgubljeni angleški kronski dragulji",
-      "naslov_orig": "S3E13 - Expedition Unknown: Vanished Crown Jewels",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2016",
-      "starostna_omejitev": "10+",
-      "opis": "Josh se odpravi na lov za legendarnim izgubljenim zakladom kralja Ivana, zato prečesava angleška močvirja za kronskimi dragulji tega preziranega kralja.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7a/c/4/7ac4a90c-18ac-4f24-b405-854302e705f8.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181136362"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "02:00",
-      "cas_konec": "04:00",
-      "trajanje": "120 min",
-      "naslov_sl": "Hudičeva cesta: Resnična zgoba o Edu in Lorraine Warren: Hudičeva cesta",
-      "naslov_orig": "Devil's Road: The True Story of Ed and Lorraine Warren",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Ed in Lorraine Warren sta postala navdih za današnje lovce na duhove. Intervjuji in arhivsko gradivo opisujejo njuno prelevitev v slavni par paranormalnih raziskovalcev.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7b/1/e/7b1e254c-1c10-4425-950e-e48f72c03cac.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181136363"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "04:00",
-      "cas_konec": "05:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S6E11 - Skrivnostna odprava: Razkritje trikotnika",
-      "naslov_orig": "S6E11 - Expedition Unknown: Revealing the Triangle (2)",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "10+",
-      "opis": "Po pogovoru s ključnimi očividci in proučevanju najnovejših dogodkov v povezavi z zgodbami s celega sveta se Josh odpravi raziskovat.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/25/6/2/256246d3-71a9-4691-a40a-6ef78ae47358.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181136369"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "05:00",
-      "cas_konec": "06:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E36 - Iskanje Velike noge: Bigfoot iz Alabame",
-      "naslov_orig": "S2E36 - Finding Bigfoot: Alabama Bigfoot",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2011",
-      "starostna_omejitev": "8+",
-      "opis": "Ekipa preveri srhljiva poročila o srečanjih z Veliki nogi podobnimi bitji v borovih gozdovih v Alabami.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/ae/4/f/ae4f2757-e74f-480f-a7b7-6b63ff8cb3ad.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181136357"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "06:00",
-      "cas_konec": "07:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E3 - Iskalci zlata na Aljaski: Življenje je trdo kot kamen",
-      "naslov_orig": "S1E3 - Alaska Gold Diggers: It's a Hard Rock Life",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2013",
-      "starostna_omejitev": "",
-      "opis": "SJ se odpravi v Fairbanks in delo v Gold Runu zaupa Johnu in njegovim možem. V Fairbanksu se ženske srečajo s povsem drugačnimi izzivi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/d/7/04d7ed5f-c30b-4a58-8bae-a8ce3170a3fb.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137265"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "07:00",
-      "cas_konec": "08:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E4 - Iskalci zlata na Aljaski: Mama ve najbolje",
-      "naslov_orig": "S1E4 - Alaska Gold Diggers: Mother Knows Best",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2013",
-      "starostna_omejitev": "",
-      "opis": "V Gold Runu pride med SJ in Johnom do prepira glede lokacij za rudarjenje. Bosta lahko pozabila na svoje spore, ker se bliža konec sezone?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b7/1/5/b7151027-8a0b-4b96-9fd4-11159535727d.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137277"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "08:00",
-      "cas_konec": "09:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S4E12 - Gradnja na Aljaski: Voda v grlo",
-      "naslov_orig": "S4E12 - Building Alaska: Crunch Time",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "",
-      "opis": "Zdaj gre zares - gradbinci morajo zavihati rokave, da bi prehiteli mater naravo in pravočasno dokončali koče.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/21/e/2/21e23cd1-ff3d-420e-b826-0d9fcc49094a.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137286"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "09:00",
-      "cas_konec": "10:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S7E1 - Gradnja na Aljaski: Gradnja na Aljaski, novi rod",
-      "naslov_orig": "S7E1 - Building Alaska: The New Generation",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "",
-      "opis": "Nov rod graditeljev se spoprime z aljaško divjino, da bi gradil samozadostne zgradbe. Novinec se sooča s kruto resničnostjo, ekipa se ves čas del spopada z naravo, oče in sin pa se lotita gradnje plavajoče koče.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/27/2/1/27219385-300a-4811-9b9f-92d6b881e84c.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137275"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "10:00",
-      "cas_konec": "11:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E2 - Graditelji skednjev: Koča v Missouriju",
-      "naslov_orig": "S2E2 - Barnwood Builders: Sherman's Missouri Cabin",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Mark Bowe si prizadeva okrepiti posel na zahodu, medtem pa fantje preobrazijo 170 let staro kočo v gostišče.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137283"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "11:00",
-      "cas_konec": "12:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E3 - Graditelji skednjev: Lesena gradnja v Lewinsburgu",
-      "naslov_orig": "S2E3 - Barnwood Builders: The Lewisburg Timber Frame",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Mark Bowe in fantje se mudijo v Lewisburgu v Zahodni Virginiji, kjer si prizadevajo dvigniti velikansko leseno gradnjo za tamkajšnjo kmečko tržnico.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137287"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "12:00",
-      "cas_konec": "13:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E11 - Ne jih poslati v nebesa",
-      "naslov_orig": "S2E11 - The Holzer Files: Ancient Evil",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Hans se je leta 1968 bal, da bi se znašel v krempljih mogočnega bitja. Ekipa se odpravi v Waterford, v zvezni državi Maine, da bi se soočili s temačnim bitjem.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9b/1/c/9b1cc257-31f0-43ae-9bc6-652c4f345617.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137272"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "13:00",
-      "cas_konec": "14:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E13 - Hudič v skali",
-      "naslov_orig": "S2E13 - The Holzer Files: Dead Calm",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Ekipa v zvezni državi Massachusetts raziskuje zgodovinsko ladjarno Bates Ship Chandlery. Jasnovidka Cindy Kaza skuša vzpostaviti stik z besnimi duhovi, ki strašijo po poslopju.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/31/2/e/312ea986-11b0-4cd5-a30c-9ae799127f9d.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137278"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "14:00",
-      "cas_konec": "15:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S14E5 - Skrivnosti v muzeju: Goljatova kost in še marsikaj",
-      "naslov_orig": "S14E5 - Mysteries at the Museum: The Goliath Bone, Money to Burn and Self-Serve Superstore",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Don si ogleda skrivnostno prazgodovinsko kost, raziskuje eksplozivno vojno zaroto za pomoč pri obrambi Amerike in razkriva izvor strategije, ki je preobrazila trgovino na drobno.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137284"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "15:00",
-      "cas_konec": "16:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S14E6 - Skrivnosti v muzeju: Po jeklenici do svobode in še marsikaj",
-      "naslov_orig": "S14E6 - Mysteries at the Museum: Zip-Lining To Freedom And More",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "10+",
-      "opis": "Don Wildman preiskuje nezaslišan pobeg čez legendarni zid, zgodbo neopevanega junaka iz državljanske vojne in skrivnostno bližnje srečanje predsednika.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137279"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "16:00",
-      "cas_konec": "17:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E5 - Brez izhoda",
-      "naslov_orig": "S1E5 - Treasure Quest: Snake Island: Radio Silence",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "narava"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "",
-      "opis": "Ekipa po nevarnem srečanju odkrije osupljivo novo sled, toda zaradi slabe komunikacije ne ve, da prihaja neurje.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/5/9/3c599199-2169-4876-ab57-724acc9c4ab8.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137276"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "17:00",
-      "cas_konec": "18:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E6 - Na pragu usode",
-      "naslov_orig": "S1E6 - Treasure Quest: Snake Island: Fortune's Doorstep",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "zabava"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "",
-      "opis": "Ekipa prodira vse globlje v osrčje Kačjega otoka in vsak korak je lahko usoden. Pustolovci nato najdejo nekaj, kar jim bo spremenilo življenje.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a6/4/2/a642bedd-239b-43c4-9c5e-af49b59751d8.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137285"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "18:00",
-      "cas_konec": "19:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E6 - Poskusni vojaki",
-      "naslov_orig": "S2E6 - Codes and Conspiracies: Experimental Soldiers",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "10+",
-      "opis": "Na vrhuncu hladne vojne so v ZDA iskali način, kako ustvariti generacijo supervojakov, ki bi v bitki uporabljali telepatijo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b6/5/4/b654d6d4-1b04-49e0-8350-114f09042066.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137266"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "19:00",
-      "cas_konec": "20:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S3E1 - Pearl Harbor",
-      "naslov_orig": "S3E1 - Codes and Conspiracies: Gold",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "12+",
-      "opis": "7. december, 1941 - zloglasen dan, ki je za vselej spremenil Ameriko. Toda ali je bil napad res presenečenje? Kaj je Franklin Roosevelt vnaprej vedel o napadu?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c8/7/f/c87f98cb-7e66-4911-8e22-5f8ed756cf57.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137281"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "20:00",
-      "cas_konec": "21:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S4E6 - Gorske pošasti: Skrivnost skednja smrtonosne mačke",
-      "naslov_orig": "S4E6 - Mountain Monsters: The Mystery of the Death Cat Barn",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2016",
-      "starostna_omejitev": "12+",
-      "opis": "Med iskanjem čerokijske smrtonosne mačke ekipa AIMS zasliši rjovenje iz skrivnostnega skednja. Privede jih do šokantnega odkritja!",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/76/e/4/76e4f06d-ccf1-4380-84b6-a18d7577ddc0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137267"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "21:00",
-      "cas_konec": "22:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E10 - Osbournovi želijo verjeti: Zabava z živalmi",
-      "naslov_orig": "S2E10 - The Osbournes Want to Believe: Party With the Animals",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "10+",
-      "opis": "Osbournovi so po ogledu posnetkov psa, ki izgleda kot duh, NLP-ja v obliki krofa z luknjo, srečanja z Veliko nogo na božič ter izkopavanja demonov popolnoma zbegani.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/36/f/f/36ff0724-1c58-430c-ad06-8fef34790cac.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137268"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "22:00",
-      "cas_konec": "23:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E6 - Prikazen kirurga",
-      "naslov_orig": "S2E6 - Ghost Nation: Spectre of the Surgeon",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "nadnaravno"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "12+",
-      "opis": "Ekipa se odpravi v Severno Karolino, da bi raziskali vest o nadnaravnih pojavih. Par se zaradi strašljivih prikazov boji za varnost svojega še nerojenega dojenčka.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f8/c/0/f8c04265-7531-4e4e-98fd-98f0aecf5155.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137273"
-    },
-    {
-      "datum": "2026-11-30",
-      "dan": "Ponedeljek",
-      "cas": "23:00",
-      "cas_konec": "00:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S4E8 - Gorske pošasti: Trapperjeva vrnitev",
-      "naslov_orig": "S4E8 - Mountain Monsters: The Return Of Trapper",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2016",
-      "starostna_omejitev": "12+",
-      "opis": "Ekipa AIMS sreča svojega vodjo Trapperja, ki razkrije manjkajočo informacijo. Z njeno pomočjo spet poskušajo najti tako imenovanega čerokijskega hudiča.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/58/2/9/5829f64e-6342-43bc-9be1-e08484af39e0.jpg",
-      "show_id": "CUP_IECOM_TRAVEL_1181137271"
     },
     {
       "datum": "2026-11-24",
@@ -6358,6 +5512,852 @@
       "opis": "Josh Gates raziskuje incident na Djatlovem prelazu, kjer je v skrivnostnih okoliščinah življenje izgubilo devet pohodnikov. V zahtevnih razmerah se poda po sledeh izginulih.",
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/7/5/3c75086f-0fb1-4fa1-bfcf-7f83faeddf78.jpg",
       "show_id": "CUP_IECOM_TRAVEL_1183144984"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "00:00",
+      "cas_konec": "01:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E4 - Najstrašnejši kraji v Ameriki: Nemirni mrtveci",
+      "naslov_orig": "S2E4 - Most Terrifying Places in America: Restless Dead",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2018",
+      "starostna_omejitev": "12+",
+      "opis": "Od nekdanje umobolnice, v kateri so izvajali poskuse na žrtvah, do odročne postojanke, kjer je zaničevana žena umorila svojega moža, ne zamudite teh grozljivih zgodb.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/be/4/a/be4a099c-f030-4bf9-93e8-a77541782099.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181136371"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "01:00",
+      "cas_konec": "02:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S3E13 - Skrivnostna odprava: Izgubljeni angleški kronski dragulji",
+      "naslov_orig": "S3E13 - Expedition Unknown: Vanished Crown Jewels",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "10+",
+      "opis": "Josh se odpravi na lov za legendarnim izgubljenim zakladom kralja Ivana, zato prečesava angleška močvirja za kronskimi dragulji tega preziranega kralja.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7a/c/4/7ac4a90c-18ac-4f24-b405-854302e705f8.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181136362"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "02:00",
+      "cas_konec": "04:00",
+      "trajanje": "120 min",
+      "naslov_sl": "Hudičeva cesta: Resnična zgoba o Edu in Lorraine Warren: Hudičeva cesta",
+      "naslov_orig": "Devil's Road: The True Story of Ed and Lorraine Warren",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "12+",
+      "opis": "Ed in Lorraine Warren sta postala navdih za današnje lovce na duhove. Intervjuji in arhivsko gradivo opisujejo njuno prelevitev v slavni par paranormalnih raziskovalcev.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7b/1/e/7b1e254c-1c10-4425-950e-e48f72c03cac.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181136363"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "04:00",
+      "cas_konec": "05:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S6E11 - Skrivnostna odprava: Razkritje trikotnika",
+      "naslov_orig": "S6E11 - Expedition Unknown: Revealing the Triangle (2)",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "10+",
+      "opis": "Po pogovoru s ključnimi očividci in proučevanju najnovejših dogodkov v povezavi z zgodbami s celega sveta se Josh odpravi raziskovat.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/25/6/2/256246d3-71a9-4691-a40a-6ef78ae47358.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181136369"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "05:00",
+      "cas_konec": "06:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E36 - Iskanje Velike noge: Bigfoot iz Alabame",
+      "naslov_orig": "S2E36 - Finding Bigfoot: Alabama Bigfoot",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2011",
+      "starostna_omejitev": "8+",
+      "opis": "Ekipa preveri srhljiva poročila o srečanjih z Veliki nogi podobnimi bitji v borovih gozdovih v Alabami.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/ae/4/f/ae4f2757-e74f-480f-a7b7-6b63ff8cb3ad.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181136357"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "06:00",
+      "cas_konec": "07:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E3 - Iskalci zlata na Aljaski: Življenje je trdo kot kamen",
+      "naslov_orig": "S1E3 - Alaska Gold Diggers: It's a Hard Rock Life",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "SJ se odpravi v Fairbanks in delo v Gold Runu zaupa Johnu in njegovim možem. V Fairbanksu se ženske srečajo s povsem drugačnimi izzivi.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/d/7/04d7ed5f-c30b-4a58-8bae-a8ce3170a3fb.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137265"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "07:00",
+      "cas_konec": "08:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E4 - Iskalci zlata na Aljaski: Mama ve najbolje",
+      "naslov_orig": "S1E4 - Alaska Gold Diggers: Mother Knows Best",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "V Gold Runu pride med SJ in Johnom do prepira glede lokacij za rudarjenje. Bosta lahko pozabila na svoje spore, ker se bliža konec sezone?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b7/1/5/b7151027-8a0b-4b96-9fd4-11159535727d.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137277"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "08:00",
+      "cas_konec": "09:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S4E12 - Gradnja na Aljaski: Voda v grlo",
+      "naslov_orig": "S4E12 - Building Alaska: Crunch Time",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2015",
+      "starostna_omejitev": "",
+      "opis": "Zdaj gre zares - gradbinci morajo zavihati rokave, da bi prehiteli mater naravo in pravočasno dokončali koče.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/21/e/2/21e23cd1-ff3d-420e-b826-0d9fcc49094a.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137286"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "09:00",
+      "cas_konec": "10:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S7E1 - Gradnja na Aljaski: Gradnja na Aljaski, novi rod",
+      "naslov_orig": "S7E1 - Building Alaska: The New Generation",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "",
+      "opis": "Nov rod graditeljev se spoprime z aljaško divjino, da bi gradil samozadostne zgradbe. Novinec se sooča s kruto resničnostjo, ekipa se ves čas del spopada z naravo, oče in sin pa se lotita gradnje plavajoče koče.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/27/2/1/27219385-300a-4811-9b9f-92d6b881e84c.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137275"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "10:00",
+      "cas_konec": "11:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E2 - Graditelji skednjev: Koča v Missouriju",
+      "naslov_orig": "S2E2 - Barnwood Builders: Sherman's Missouri Cabin",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Mark Bowe si prizadeva okrepiti posel na zahodu, medtem pa fantje preobrazijo 170 let staro kočo v gostišče.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137283"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "11:00",
+      "cas_konec": "12:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E3 - Graditelji skednjev: Lesena gradnja v Lewinsburgu",
+      "naslov_orig": "S2E3 - Barnwood Builders: The Lewisburg Timber Frame",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Mark Bowe in fantje se mudijo v Lewisburgu v Zahodni Virginiji, kjer si prizadevajo dvigniti velikansko leseno gradnjo za tamkajšnjo kmečko tržnico.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137287"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "12:00",
+      "cas_konec": "13:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E11 - Ne jih poslati v nebesa",
+      "naslov_orig": "S2E11 - The Holzer Files: Ancient Evil",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "nadnaravno"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "12+",
+      "opis": "Hans se je leta 1968 bal, da bi se znašel v krempljih mogočnega bitja. Ekipa se odpravi v Waterford, v zvezni državi Maine, da bi se soočili s temačnim bitjem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9b/1/c/9b1cc257-31f0-43ae-9bc6-652c4f345617.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137272"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "13:00",
+      "cas_konec": "14:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E13 - Hudič v skali",
+      "naslov_orig": "S2E13 - The Holzer Files: Dead Calm",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "nadnaravno"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "12+",
+      "opis": "Ekipa v zvezni državi Massachusetts raziskuje zgodovinsko ladjarno Bates Ship Chandlery. Jasnovidka Cindy Kaza skuša vzpostaviti stik z besnimi duhovi, ki strašijo po poslopju.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/31/2/e/312ea986-11b0-4cd5-a30c-9ae799127f9d.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137278"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "14:00",
+      "cas_konec": "15:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S14E5 - Skrivnosti v muzeju: Goljatova kost in še marsikaj",
+      "naslov_orig": "S14E5 - Mysteries at the Museum: The Goliath Bone, Money to Burn and Self-Serve Superstore",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "10+",
+      "opis": "Don si ogleda skrivnostno prazgodovinsko kost, raziskuje eksplozivno vojno zaroto za pomoč pri obrambi Amerike in razkriva izvor strategije, ki je preobrazila trgovino na drobno.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137284"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "15:00",
+      "cas_konec": "16:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S14E6 - Skrivnosti v muzeju: Po jeklenici do svobode in še marsikaj",
+      "naslov_orig": "S14E6 - Mysteries at the Museum: Zip-Lining To Freedom And More",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "10+",
+      "opis": "Don Wildman preiskuje nezaslišan pobeg čez legendarni zid, zgodbo neopevanega junaka iz državljanske vojne in skrivnostno bližnje srečanje predsednika.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137279"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "16:00",
+      "cas_konec": "17:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E5 - Brez izhoda",
+      "naslov_orig": "S1E5 - Treasure Quest: Snake Island: Radio Silence",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "narava"
+      ],
+      "leto": "2015",
+      "starostna_omejitev": "",
+      "opis": "Ekipa po nevarnem srečanju odkrije osupljivo novo sled, toda zaradi slabe komunikacije ne ve, da prihaja neurje.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/5/9/3c599199-2169-4876-ab57-724acc9c4ab8.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137276"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "17:00",
+      "cas_konec": "18:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E6 - Na pragu usode",
+      "naslov_orig": "S1E6 - Treasure Quest: Snake Island: Fortune's Doorstep",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "zabava"
+      ],
+      "leto": "2015",
+      "starostna_omejitev": "",
+      "opis": "Ekipa prodira vse globlje v osrčje Kačjega otoka in vsak korak je lahko usoden. Pustolovci nato najdejo nekaj, kar jim bo spremenilo življenje.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a6/4/2/a642bedd-239b-43c4-9c5e-af49b59751d8.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137285"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "18:00",
+      "cas_konec": "19:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E6 - Poskusni vojaki",
+      "naslov_orig": "S2E6 - Codes and Conspiracies: Experimental Soldiers",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2015",
+      "starostna_omejitev": "10+",
+      "opis": "Na vrhuncu hladne vojne so v ZDA iskali način, kako ustvariti generacijo supervojakov, ki bi v bitki uporabljali telepatijo.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b6/5/4/b654d6d4-1b04-49e0-8350-114f09042066.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137266"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "19:00",
+      "cas_konec": "20:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S3E1 - Pearl Harbor",
+      "naslov_orig": "S3E1 - Codes and Conspiracies: Gold",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2015",
+      "starostna_omejitev": "12+",
+      "opis": "7. december, 1941 - zloglasen dan, ki je za vselej spremenil Ameriko. Toda ali je bil napad res presenečenje? Kaj je Franklin Roosevelt vnaprej vedel o napadu?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c8/7/f/c87f98cb-7e66-4911-8e22-5f8ed756cf57.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137281"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "20:00",
+      "cas_konec": "21:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S4E6 - Gorske pošasti: Skrivnost skednja smrtonosne mačke",
+      "naslov_orig": "S4E6 - Mountain Monsters: The Mystery of the Death Cat Barn",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "12+",
+      "opis": "Med iskanjem čerokijske smrtonosne mačke ekipa AIMS zasliši rjovenje iz skrivnostnega skednja. Privede jih do šokantnega odkritja!",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/76/e/4/76e4f06d-ccf1-4380-84b6-a18d7577ddc0.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137267"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "21:00",
+      "cas_konec": "22:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E10 - Osbournovi želijo verjeti: Zabava z živalmi",
+      "naslov_orig": "S2E10 - The Osbournes Want to Believe: Party With the Animals",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "10+",
+      "opis": "Osbournovi so po ogledu posnetkov psa, ki izgleda kot duh, NLP-ja v obliki krofa z luknjo, srečanja z Veliko nogo na božič ter izkopavanja demonov popolnoma zbegani.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/36/f/f/36ff0724-1c58-430c-ad06-8fef34790cac.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137268"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "22:00",
+      "cas_konec": "23:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E6 - Prikazen kirurga",
+      "naslov_orig": "S2E6 - Ghost Nation: Spectre of the Surgeon",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "nadnaravno"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "12+",
+      "opis": "Ekipa se odpravi v Severno Karolino, da bi raziskali vest o nadnaravnih pojavih. Par se zaradi strašljivih prikazov boji za varnost svojega še nerojenega dojenčka.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f8/c/0/f8c04265-7531-4e4e-98fd-98f0aecf5155.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137273"
+    },
+    {
+      "datum": "2026-11-30",
+      "dan": "Ponedeljek",
+      "cas": "23:00",
+      "cas_konec": "00:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S4E8 - Gorske pošasti: Trapperjeva vrnitev",
+      "naslov_orig": "S4E8 - Mountain Monsters: The Return Of Trapper",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "12+",
+      "opis": "Ekipa AIMS sreča svojega vodjo Trapperja, ki razkrije manjkajočo informacijo. Z njeno pomočjo spet poskušajo najti tako imenovanega čerokijskega hudiča.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/58/2/9/5829f64e-6342-43bc-9be1-e08484af39e0.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1181137271"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "00:00",
+      "cas_konec": "01:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E3 - Nasini nepojasnjeni dosjeji: Vzpon viteza teme",
+      "naslov_orig": "S1E3 - NASA's Unexplained Files: Black Knight Rises",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2014",
+      "starostna_omejitev": "",
+      "opis": "Hubblov teleskop je zaznal na tisoče neznanih predmetov, ki potujejo z nadsvetlobno hitrostjo. Ali nas opazujejo? Oziroma ali smo morda mi sami Nezemljani z drugega planeta?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/1b/0/3/1b03a3b6-f2b8-465b-9b6b-7ded97dc3557.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183144991"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "01:00",
+      "cas_konec": "02:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S3E14 - Skrivnostna odprava: Rommlov zaklad",
+      "naslov_orig": "S3E14 - Expedition Unknown: Corsica's Nazi Treasure",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "10+",
+      "opis": "Pustolovec in raziskovalec Josh Gates nadaljuje z iskanjem resnice v zvezi z nerazrešenimi skrivnostmi najvznemirljivejših in najzanimivejših legend.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7a/c/4/7ac4a90c-18ac-4f24-b405-854302e705f8.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183144992"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "02:00",
+      "cas_konec": "03:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E1 - Lovci na duhove: Posestvo Thornhaven",
+      "naslov_orig": "S2E1 - Ghost Brothers: Thornhaven Manor",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2009",
+      "starostna_omejitev": "12+",
+      "opis": "Lovci na duhove v Indiani raziskujejo domnevno nadnaravne dogodke na zgodovinskem posestvu Thornhaven. Ali so zanje krivi žrtev umora in člani njegove družine?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/0d/a/9/0da90aa4-a898-4da1-9b4d-c123a9c2551a.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145002"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "03:00",
+      "cas_konec": "04:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E2 - Lovci na duhove: Skrivnostna hiša Winchestrovih",
+      "naslov_orig": "S2E2 - Ghost Brothers: Winchester Mystery House",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2009",
+      "starostna_omejitev": "12+",
+      "opis": "Fantje se odpravijo v Kalifornijo, kjer preiskujejo domovanje ekscentrične dedinje puškarske dinastije Winchester. Ali je bil njen strah pred maščevalnimi duhovi upravičen?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b9/2/6/b92659b0-452e-4a69-962d-60f84971b8b1.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183144982"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "04:00",
+      "cas_konec": "05:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S6E18 - Skrivnostna odprava: Najhladnejši sibirski primer",
+      "naslov_orig": "S6E18 - Expedition Unknown: Siberia's Coldest Case",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "10+",
+      "opis": "Josh Gates raziskuje incident na Djatlovem prelazu, kjer je v skrivnostnih okoliščinah življenje izgubilo devet pohodnikov. V zahtevnih razmerah se poda po sledeh izginulih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/7/5/3c75086f-0fb1-4fa1-bfcf-7f83faeddf78.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183144983"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "05:00",
+      "cas_konec": "06:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E38 - Iskanje Velike noge: Risanje sasquatcha",
+      "naslov_orig": "S2E38 - Finding Bigfoot: Sketching Sasquatch",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2011",
+      "starostna_omejitev": "8+",
+      "opis": "Ekipa odpotuje na mejo med Kalifornijo in Nevado, da bi preiskali zvočni posnetek z morebitno Veliko nogo. Kaj bo pokazala njihova raziskava?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/1d/6/c/1d6c66e5-78c8-4a72-870e-2731f5e6a5a8.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183144998"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "06:00",
+      "cas_konec": "07:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E5 - Iskalci zlata na Aljaski: Led, led, mala",
+      "naslov_orig": "S1E5 - Alaska Gold Diggers: Ice Ice Baby",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "Z uspešnim delom skupine v Gold Runu se začnejo stvari obračati na bolje. A ko se začnejo ledene zimske nevihte, morajo vsi zapustiti kamp.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/20/c/7/20c74163-984b-4a2b-979a-35cf86b7991c.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145219"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "07:00",
+      "cas_konec": "08:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E6 - Iskalci zlata na Aljaski: Zadnji tovor",
+      "naslov_orig": "S1E6 - Alaska Gold Diggers: The Final Haul",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "Ekipa pobegne pred nevihtami v Gold Runu v Fairbanks. Bodo uspeli najti dovolj zlata pred koncem sezone, da se bodo lahko prihodnje leto vrnili?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c2/d/4/c2d46e40-6385-4d90-82be-8d0170612809.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145202"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "08:00",
+      "cas_konec": "09:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S7E2 - Gradnja na Aljaski: Trdo delo je pomembnejše od nadarjenosti",
+      "naslov_orig": "S7E2 - Building Alaska: Hard Work Beats Talent",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "",
+      "opis": "Nick se spopada s plimovanjem, ko poskuša priti do stebrov za temelje, Brannonova ekipa pa obtiči na blatni poti, ko poskuša pripeljati nov gradbeni material. Jere in Ben nadaljujeta gradnjo aluminijaste barke.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/48/8/d/488d0826-0cbc-4536-8c98-a23f2384455d.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145207"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "09:00",
+      "cas_konec": "10:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S7E3 - Gradnja na Aljaski: Noetova barka",
+      "naslov_orig": "S7E3 - Building Alaska: Noah's Barge",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "",
+      "opis": "Jere, Ben in Tim se trudijo spraviti 34 metrov dolgo barko na prikolico, orkanski vetrovi pa prestavijo splavitev. Nickovi sorodniki in prijatelji pa imajo težave pri nameščanju pilotov, potrebnih za gradnjo njegove ribiške koče in skladišča.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/48/8/d/488d0826-0cbc-4536-8c98-a23f2384455d.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145216"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "10:00",
+      "cas_konec": "11:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E4 - Graditelji skednjev: Johnnyjeva kapela iz brun",
+      "naslov_orig": "S2E4 - Barnwood Builders: Johnny Jett's Log Chapel",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Mark Bowe in fantje se odpravijo v domači kraj Johnnyja Jetta in tam zgradijo kapelo iz brun.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145217"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "11:00",
+      "cas_konec": "12:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E5 - Graditelji skednjev: Skedenj v Kincheloeju",
+      "naslov_orig": "S2E5 - Barnwood Builders: The Kincheloe Cattle Barn",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Mark Bowe in fantje odpotujejo v Jane Lew v Zahodni Virginiji, da bi rešili les 120 let starega skednja, ki je odrejen za rušenje.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/a/e/7daef49b-1d87-4f16-8420-76588fa750a1.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145220"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "12:00",
+      "cas_konec": "13:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E1 - Sorodne duše: Nepovabljeni gostje",
+      "naslov_orig": "S2E1 - Kindred Spirits: Uninvited Guests",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "10+",
+      "opis": "Pretreseni par pokliče na pomoč, potem ko sta bila priča lebdenju stola na njunem domu. Obisk jasnovidca razkrije grozljivo resnico, ki šokira Adama in Amy.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a9/1/5/a91510e7-ab5e-49ff-ba2c-dff7c52094c6.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145221"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "13:00",
+      "cas_konec": "14:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E2 - Sorodne duše: Dobrodošli pri Holmesu",
+      "naslov_orig": "S2E2 - Kindred Spirits: Home Sweet Holmes",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "10+",
+      "opis": "Adam in Amy preiskujeta na domu pisatelja, kjer nek duh ustrahuje dve deklici. Je dogajanje povezano z umorom, ki se je zgodil pred več kot 100 leti?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a9/1/5/a91510e7-ab5e-49ff-ba2c-dff7c52094c6.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145223"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "14:00",
+      "cas_konec": "15:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S14E7 - Skrivnosti v muzeju: Goreči Smokey in še marsikaj",
+      "naslov_orig": "S14E7 - Mysteries at the Museum: Smokey's on Fire And More",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "10+",
+      "opis": "Don pripoveduje zgodbo o usnjenem pasovju, ki ga je nosil resnični medved Smokey, preiskuje ostanke vesoljske gmote in razkrije šokantno resnico o Napoleonovem padcu z okrašenim sedlom.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145203"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "15:00",
+      "cas_konec": "16:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S14E8 - Skrivnosti v muzeju: Obsedeni krompir in še marsikaj",
+      "naslov_orig": "S14E8 - Mysteries at the Museum: Demon Potato, Boozy Ballot and Ouija Believe It",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "10+",
+      "opis": "Don si ogleduje dozdevno obseden krompir, preučuje star stol, povezan z omamnim poglavjem v življenju Georgea Washingtona, in raziskuje presenetljiv izvor znamenite naprave za paranormalno komunikacijo.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/1/2/041234ef-a59e-4845-baba-8d0333e9cd66.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145210"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "16:00",
+      "cas_konec": "17:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E1 - Krvna sled",
+      "naslov_orig": "S2E1 - Treasure Quest: Snake Island: The Trail of Blood",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "zabava"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "",
+      "opis": "Pomembna sled na Snake Islandu pošlje ekipo v nevarni paragvajski pragozd.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a6/d/8/a6d8183e-fbb4-4542-bb90-e8078971a2a2.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145224"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "17:00",
+      "cas_konec": "18:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E2 - Prekleta sreča",
+      "naslov_orig": "S2E2 - Treasure Quest: Snake Island: A Cursed Fortune",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "narava"
+      ],
+      "leto": "2016",
+      "starostna_omejitev": "",
+      "opis": "Ekipa se sestane z zgodovinarjem, ki jim da namig in jih posvari o preteklosti zaklada.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/19/1/2/19123e55-47e5-478c-84de-d970c28b161a.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145211"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "18:00",
+      "cas_konec": "19:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E1 - Odprava v neznano: Lov na Nezemljane: Bližnja srečanja",
+      "naslov_orig": "S1E1 - Expedition Unknown: Hunt for Extraterrestrials: Close Encounters",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "",
+      "opis": "Josh Gates začne svoje iskanje zunajzemeljskega življenja z edinstvenim obiskom NASE in odpravo v Čile, kjer znanstveniki in ufologi prihajajo do novih odkritij.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/b/3/c1b30a2b-ac11-4487-8355-11bfc3022477.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145225"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "19:00",
+      "cas_konec": "20:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E2 - Odprava v neznano: Lov na Nezemljane: Obiskovalci iz davnine",
+      "naslov_orig": "S1E2 - Expedition Unknown: Hunt for Extraterrestrials: Ancient Visitors",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "",
+      "opis": "Joshevo potovanje se nadaljuje na Velikonočnem otoku, ki naj bi ga po prepričanju nekaterih pred enim tisočletjem obiskali nezemljani. Nato v Zimbabveju obišče kraj, kamor je pred kratkim padel meteorit in ki morda ponuja dokaze, da je življenje na Zemljo prišlo iz vesolja.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/b/3/c1b30a2b-ac11-4487-8355-11bfc3022477.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145215"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "20:00",
+      "cas_konec": "21:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S5E1 - Gorske pošasti: Volkovi Zahodne Virginije",
+      "naslov_orig": "S5E1 - Mountain Monsters: The Wolves Of West Virginia",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "12+",
+      "opis": "Po Trapperjevi nepričakovani smrti se ekipa poda na novo pustolovščino, ki jo je ta organiziral, še preden je preminil.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/8f/1/d/8f1dd0b1-9386-431b-9dce-5921a6dee524.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145212"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "21:00",
+      "cas_konec": "22:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E11 - Osbournovi želijo verjeti: Ples v luninem sijaju",
+      "naslov_orig": "S2E11 - The Osbournes Want to Believe: Dancing In the Lunar Lights",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "10+",
+      "opis": "Osbournovi si ogledajo posnetke otroških duhov in dokaze o dejavnosti Nezemljanov. Teorija zarote o Luni pa jih je že povsem prepričala.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dd/4/8/dd4864fd-248b-4449-9618-87444048f91f.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145218"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "22:00",
+      "cas_konec": "23:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E8 - Tovarna strahu 911",
+      "naslov_orig": "S2E8 - Ghost Nation: Evil Ink",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "nadnaravno"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "12+",
+      "opis": "Jason, Steve, Dave in Shari raziskujejo, ali se dogaja kaj paranormalnega v tovarni v New Jerseyju. Zaradi nujnega medicinskega primera je ogrožena celotna preiskava.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/70/0/f/700f9cca-6a1a-4470-b467-36f9550500c2.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145213"
+    },
+    {
+      "datum": "2026-12-07",
+      "dan": "Ponedeljek",
+      "cas": "23:00",
+      "cas_konec": "00:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S5E2 - Gorske pošasti: Pasje sledi ob grobu",
+      "naslov_orig": "S5E2 - Mountain Monsters: K-9 Tracks By the Grave",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "12+",
+      "opis": "Willy in Divji Bill med postavljanjem pasti slišita strašljivo rjovenje. Ekipa s pomočjo Trapperjevega osebnega dnevnika na genijalen način pridobi odtise stopal.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/58/2/9/5829f64e-6342-43bc-9be1-e08484af39e0.jpg",
+      "show_id": "CUP_IECOM_TRAVEL_1183145204"
     }
   ]
 }
