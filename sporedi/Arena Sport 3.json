@@ -1,313 +1,10 @@
 {
   "kanal": "Arena Sport 3",
   "ch_ext_id": "arena-sport-3",
-  "posodobljeno": "2026-12-01 12:26",
-  "od": "2026-11-24",
-  "do": "2026-12-08",
+  "posodobljeno": "2026-12-02 12:26",
+  "od": "2026-11-25",
+  "do": "2026-12-09",
   "oddaje": [
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "00:35",
-      "cas_konec": "02:30",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Parma - Roma, Serie A 2026/2027",
-      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Parma - Roma",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d3/9/a/d39afab4-38f3-48d0-89cd-bd432016fabe.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184369900",
-      "friendly_id": "nogomet_m_parma__roma_serie_a_2026_2027_8905a25b"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "02:30",
-      "cas_konec": "04:25",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Lille - O. Lyon, Ligue 1 2026/2027",
-      "naslov_orig": "Nogomet: Ligue 1: Lille - Lyon",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184369901",
-      "friendly_id": "nogomet_m_lille__o_lyon_ligue_1_2026_2027_1a31587b"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "04:25",
-      "cas_konec": "06:20",
-      "trajanje": "115 min",
-      "naslov_sl": "Košarka (M): Mega - Studentski centar, ABA liga 2026/2027, Skupina B",
-      "naslov_orig": "Košarka: ABA liga: Mega Superbet - SC Derby",
-      "kategorija": "Šport",
-      "zanr": [
-        "košarka"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184369902",
-      "friendly_id": "kosarka_m_mega__studentski_centar_aba_liga_2026_2027_skupina_b_bccff249"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "06:20",
-      "cas_konec": "06:40",
-      "trajanje": "20 min",
-      "naslov_sl": "EHF Liga prvakov 2026/27: Glavni del: Pregled 1.kroga",
-      "naslov_orig": "Handball: Champions League: Highlights",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/01/8/d/018d98b2-539b-4fc6-91c1-9e9ede83c8f0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370007",
-      "friendly_id": "ehf_liga_prvakov_2026_27_glavni_del_pregled_1kroga_3a2803e8"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "06:40",
-      "cas_konec": "08:35",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Bologna - Udinese, Serie A 2026/2027",
-      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Bologna - Udinese",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d3/9/a/d39afab4-38f3-48d0-89cd-bd432016fabe.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370008",
-      "friendly_id": "nogomet_m_bologna__udinese_serie_a_2026_2027_e1b41e49"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "08:35",
-      "cas_konec": "10:30",
-      "trajanje": "115 min",
-      "naslov_sl": "Košarka (M): Cluj - Zadar, ABA liga 2026/2027, Skupina B",
-      "naslov_orig": "Košarka: ABA liga: UBT Cluj Napoca - Zadar",
-      "kategorija": "Šport",
-      "zanr": [
-        "košarka"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370009",
-      "friendly_id": "kosarka_m_cluj__zadar_aba_liga_2026_2027_skupina_b_cdf415bb"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "10:30",
-      "cas_konec": "12:25",
-      "trajanje": "115 min",
-      "naslov_sl": "Hokej na ledu (M): S. J. Sharks - M. Wild, NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: San Jose Sharks - Minnesota Wild",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370010",
-      "friendly_id": "hokej_na_ledu_m_s_j_sharks__m_wild_nhl_2026_2027_0b370937"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "12:25",
-      "cas_konec": "12:55",
-      "trajanje": "30 min",
-      "naslov_sl": "S0E20 - Hommage",
-      "naslov_orig": "S0E20 - Hommage",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "10+",
-      "opis": "V tej epizodi se poklonimo emblematičnim rivalstvom v nogometu, začenši z argentinsko vendeto med Boca Juniors in River Plate, pa tudi dvema derbijema, ki sta nekoliko bolj prijateljska, Inter Milan proti AC Milan in Liverpool proti Evertonu.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c9/0/5/c90554e8-0330-4f57-9777-a70e8276f66a.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370011"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "12:55",
-      "cas_konec": "13:25",
-      "trajanje": "30 min",
-      "naslov_sl": "S0E10 - NFL Game Day 2026/27",
-      "naslov_orig": "S0E10 - NFL Gameday",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Pravim ljubiteljem NFL-a ta oddaja prinaša vse, kar je potrebno. Predstavila vam bo igralce in njihove ekipe, skupaj z njimi pa tudi najbolj priljubljeni šport v ZDA.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9c/9/4/9c94b9d6-2f8b-4872-bd1b-3572ee2d5616.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370012",
-      "friendly_id": "nfl_game_day_2026_27_cef3b2d5"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "13:25",
-      "cas_konec": "15:20",
-      "trajanje": "115 min",
-      "naslov_sl": "Košarka (M): FMP - Igokea, ABA liga 2026/2027, Skupina A",
-      "naslov_orig": "Košarka: ABA liga: FMP - Igokea m:tel",
-      "kategorija": "Šport",
-      "zanr": [
-        "košarka"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370013",
-      "friendly_id": "kosarka_m_fmp__igokea_aba_liga_2026_2027_skupina_a_91d43fa6"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "15:20",
-      "cas_konec": "17:15",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Monaco - Auxerre, Ligue 1 2026/2027",
-      "naslov_orig": "Nogomet: Ligue 1: Monaco - Auxerre",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370014",
-      "friendly_id": "nogomet_m_monaco__auxerre_ligue_1_2026_2027_b3b8d954"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "17:15",
-      "cas_konec": "17:45",
-      "trajanje": "30 min",
-      "naslov_sl": "NFL 2026/27: Pregled 11. tedna",
-      "naslov_orig": "Američki fudbal: NFL: Pregled",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9c/9/4/9c94b9d6-2f8b-4872-bd1b-3572ee2d5616.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370015",
-      "friendly_id": "nfl_2026_27_pregled_11_tedna_c2e98035"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "17:45",
-      "cas_konec": "19:40",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Sassuolo - Genoa, Serie A 2026/2027",
-      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Sassuolo - Genoa",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d3/9/a/d39afab4-38f3-48d0-89cd-bd432016fabe.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370016",
-      "friendly_id": "nogomet_m_sassuolo__genoa_serie_a_2026_2027_646c3120"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "19:40",
-      "cas_konec": "21:35",
-      "trajanje": "115 min",
-      "naslov_sl": "Hokej na ledu (M): S. J. Sharks - M. Wild, NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: San Jose Sharks - Minnesota Wild",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370017",
-      "friendly_id": "hokej_na_ledu_m_s_j_sharks__m_wild_nhl_2026_2027_8fb15203"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "21:35",
-      "cas_konec": "23:30",
-      "trajanje": "115 min",
-      "naslov_sl": "Košarka (M): Mega - Studentski centar, ABA liga 2026/2027, Skupina B",
-      "naslov_orig": "Košarka: ABA liga: Mega Superbet - SC Derby",
-      "kategorija": "Šport",
-      "zanr": [
-        "košarka"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370018",
-      "friendly_id": "kosarka_m_mega__studentski_centar_aba_liga_2026_2027_skupina_b_dc2c8b46"
-    },
-    {
-      "datum": "2026-11-24",
-      "dan": "Torek",
-      "cas": "23:30",
-      "cas_konec": "01:25",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Bologna - Udinese, Serie A 2026/2027",
-      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Bologna - Udinese",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d3/9/a/d39afab4-38f3-48d0-89cd-bd432016fabe.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1184370019",
-      "friendly_id": "nogomet_m_bologna__udinese_serie_a_2026_2027_c767b7eb"
-    },
     {
       "datum": "2026-11-25",
       "dan": "Sreda",
@@ -573,273 +270,6 @@
       "opis": "",
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/12/a/1/12a1f61a-a27c-4a6a-a161-10526ef89921.jpg",
       "show_id": "CUP_IECOM_ARENASLO3_1185571348"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "00:25",
-      "cas_konec": "02:20",
-      "trajanje": "115 min",
-      "naslov_sl": "Hokej na ledu (M): Penguins - Jackets, NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: Pittsburgh Penguins - Columbus Blue Jackets",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782169",
-      "friendly_id": "hokej_na_ledu_m_penguins__jackets_nhl_2026_2027_ebce23af"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "02:20",
-      "cas_konec": "04:15",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Angers - Lens, Ligue 1 2026/2027",
-      "naslov_orig": "Nogomet: Ligue 1: Angers - Lens",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782170",
-      "friendly_id": "nogomet_m_angers__lens_ligue_1_2026_2027_a5aebf67"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "04:15",
-      "cas_konec": "06:15",
-      "trajanje": "120 min",
-      "naslov_sl": "Hokej na ledu (M): Utah - M. Canadiens, NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: Utah Mammoth - Montreal Canadiens",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782171",
-      "friendly_id": "hokej_na_ledu_m_utah__m_canadiens_nhl_2026_2027_a9b00e78"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "06:15",
-      "cas_konec": "08:10",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Nice - Troyes, Ligue 1 2026/2027",
-      "naslov_orig": "Nogomet: Ligue 1: Nice - Troyes",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782172",
-      "friendly_id": "nogomet_m_nice__troyes_ligue_1_2026_2027_a8ed7a76"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "08:10",
-      "cas_konec": "09:55",
-      "trajanje": "105 min",
-      "naslov_sl": "Rokomet (M):  Sesvete - IK Saevehof, EHF Evropska liga 2026/2027, Skupina D",
-      "naslov_orig": "Rokomet: EHF Evropska liga: Sesvete - Savehof",
-      "kategorija": "Šport",
-      "zanr": [
-        "rokomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782173",
-      "friendly_id": "rokomet_m__sesvete__ik_saevehof_ehf_evropska_liga_2026_2027_skupina_d_e2942b9f"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "09:55",
-      "cas_konec": "11:40",
-      "trajanje": "105 min",
-      "naslov_sl": "Rokomet (M): Chambery - Izvidac Ljubuski, EHF Evropska liga 2026/2027, Skupina C",
-      "naslov_orig": "Rokomet: EHF Evropska liga: Chambery - Izviđač",
-      "kategorija": "Šport",
-      "zanr": [
-        "rokomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782174",
-      "friendly_id": "rokomet_m_chambery__izvidac_ljubuski_ehf_evropska_liga_2026_2027_skupina_c_6e23899f"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "11:40",
-      "cas_konec": "13:40",
-      "trajanje": "120 min",
-      "naslov_sl": "Hokej na ledu (M): E. Oilers - Buffalo Sabres , NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: Edmonton Oilers - Buffalo Sabres",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782175",
-      "friendly_id": "hokej_na_ledu_m_e_oilers__buffalo_sabres__nhl_2026_2027_b3dd0d68"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "13:40",
-      "cas_konec": "14:40",
-      "trajanje": "60 min",
-      "naslov_sl": "Segunda Division 2026/27: Pregled 16. kroga",
-      "naslov_orig": "Resúmenes LALIGA HyperMotion",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Prinašamo pregled najboljših trenutkov španske 2. nogometne lige. Vabljeni k ogledu!",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/24/3/0/2430c53d-036b-4eff-8d2d-723bba7ba229.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782176",
-      "friendly_id": "segunda_division_2026_27_pregled_16_kroga_d9df84aa"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "14:40",
-      "cas_konec": "16:35",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Novi Pazar - Crvena z., Srbska liga 2026/2027",
-      "naslov_orig": "Nogomet: Superliga Srbije: Novi Pazar - Crvena zvezda",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Srbska SuperLiga je najmočnejše ligaško nogometno tekmovanje v Srbiji. V njej sodeluje 20 ekip.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6a/2/d/6a2dd323-6d30-46f1-9e45-33947475b158.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1189419859",
-      "friendly_id": "nogomet_m_novi_pazar__crvena_z_srbska_liga_2026_2027_c02a85c8"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "16:35",
-      "cas_konec": "18:20",
-      "trajanje": "105 min",
-      "naslov_sl": "Rokomet (M):  Sesvete - IK Saevehof, EHF Evropska liga 2026/2027, Skupina D",
-      "naslov_orig": "Rokomet: EHF Evropska liga: Sesvete - Savehof",
-      "kategorija": "Šport",
-      "zanr": [
-        "rokomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782178",
-      "friendly_id": "rokomet_m__sesvete__ik_saevehof_ehf_evropska_liga_2026_2027_skupina_d_88d4895f"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "18:20",
-      "cas_konec": "19:05",
-      "trajanje": "45 min",
-      "naslov_sl": "Serie A 2026/27: Pregled 13. kroga",
-      "naslov_orig": "Italian Serie A: Highlights",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Prinašamo vam pregled tekem in najboljše trenutke iz lige Serie A, najvišje divizije v italijanskem nogometnem sistemu.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a2/a/2/a2a2f9bb-3bfb-47e0-8778-b235c489e5dc.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782179",
-      "friendly_id": "serie_a_2026_27_pregled_13_kroga_cd2cabc0"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "19:05",
-      "cas_konec": "21:00",
-      "trajanje": "115 min",
-      "naslov_sl": "Nogomet (M): Nice - Troyes, Ligue 1 2026/2027",
-      "naslov_orig": "Nogomet: Ligue 1: Nice - Troyes",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782180",
-      "friendly_id": "nogomet_m_nice__troyes_ligue_1_2026_2027_505eca9f"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "21:00",
-      "cas_konec": "23:15",
-      "trajanje": "135 min",
-      "naslov_sl": "Nogomet (M): Como - Cremonese, Coppa Italia 2026/2027, Osmina finala",
-      "naslov_orig": "Nogomet: Coppa Italia: Osmina finala: Como - Cremonese",
-      "kategorija": "Šport",
-      "zanr": [
-        "nogomet"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Vse tekme glavnega italijanskega nogometnega pokala v živo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/e9/f/c/e9fc0f36-82c2-45cf-a3de-598b8a13573f.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782181",
-      "zivo": true,
-      "friendly_id": "nogomet_m_como__cremonese_coppa_italia_2026_2027_osmina_finala_49522cd4"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "23:15",
-      "cas_konec": "23:45",
-      "trajanje": "30 min",
-      "naslov_sl": "Ligue 1 2026/27: Pregled 12. kroga",
-      "naslov_orig": "French Ligue 1 Highlights",
-      "kategorija": "Šport",
-      "zanr": [
-        ""
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte športno oddajo, posvečeno Ligue 1, prvi francoski nogometni ligi.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/12/8/5/1285997c-ac3b-4717-8560-0a4e17d5158e.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782182",
-      "friendly_id": "ligue_1_2026_27_pregled_12_kroga_34480df8"
     },
     {
       "datum": "2026-11-26",
@@ -1108,25 +538,6 @@
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
       "show_id": "CUP_IECOM_ARENASLO3_1186114974",
       "friendly_id": "kosarka_m_fmp__igokea_aba_liga_2026_2027_skupina_a_f73b941f"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "23:45",
-      "cas_konec": "01:45",
-      "trajanje": "120 min",
-      "naslov_sl": "Hokej na ledu (M): E. Oilers - Buffalo Sabres , NHL 2026/2027",
-      "naslov_orig": "Hokej: NHL: Edmonton Oilers - Buffalo Sabres",
-      "kategorija": "Šport",
-      "zanr": [
-        "hokej"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
-      "show_id": "CUP_IECOM_ARENASLO3_1188782183",
-      "friendly_id": "hokej_na_ledu_m_e_oilers__buffalo_sabres__nhl_2026_2027_02ec0266"
     },
     {
       "datum": "2026-12-03",
@@ -4172,6 +3583,557 @@
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
       "show_id": "CUP_IECOM_ARENASLO3_1191430671",
       "friendly_id": "rokomet_z_grcija__danska_ehf_euro_2026_skupina_c_dabc0ccb"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "00:25",
+      "cas_konec": "02:20",
+      "trajanje": "115 min",
+      "naslov_sl": "Hokej na ledu (M): Penguins - Jackets, NHL 2026/2027",
+      "naslov_orig": "Hokej: NHL: Pittsburgh Penguins - Columbus Blue Jackets",
+      "kategorija": "Šport",
+      "zanr": [
+        "hokej"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782169",
+      "friendly_id": "hokej_na_ledu_m_penguins__jackets_nhl_2026_2027_ebce23af"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "02:20",
+      "cas_konec": "04:15",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Angers - Lens, Ligue 1 2026/2027",
+      "naslov_orig": "Nogomet: Ligue 1: Angers - Lens",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782170",
+      "friendly_id": "nogomet_m_angers__lens_ligue_1_2026_2027_a5aebf67"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "04:15",
+      "cas_konec": "06:15",
+      "trajanje": "120 min",
+      "naslov_sl": "Hokej na ledu (M): Utah - M. Canadiens, NHL 2026/2027",
+      "naslov_orig": "Hokej: NHL: Utah Mammoth - Montreal Canadiens",
+      "kategorija": "Šport",
+      "zanr": [
+        "hokej"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782171",
+      "friendly_id": "hokej_na_ledu_m_utah__m_canadiens_nhl_2026_2027_a9b00e78"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "06:15",
+      "cas_konec": "08:10",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Nice - Troyes, Ligue 1 2026/2027",
+      "naslov_orig": "Nogomet: Ligue 1: Nice - Troyes",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782172",
+      "friendly_id": "nogomet_m_nice__troyes_ligue_1_2026_2027_a8ed7a76"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "08:10",
+      "cas_konec": "09:55",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (M):  Sesvete - IK Saevehof, EHF Evropska liga 2026/2027, Skupina D",
+      "naslov_orig": "Rokomet: EHF Evropska liga: Sesvete - Savehof",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782173",
+      "friendly_id": "rokomet_m__sesvete__ik_saevehof_ehf_evropska_liga_2026_2027_skupina_d_e2942b9f"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "09:55",
+      "cas_konec": "11:40",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (M): Chambery - Izvidac Ljubuski, EHF Evropska liga 2026/2027, Skupina C",
+      "naslov_orig": "Rokomet: EHF Evropska liga: Chambery - Izviđač",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782174",
+      "friendly_id": "rokomet_m_chambery__izvidac_ljubuski_ehf_evropska_liga_2026_2027_skupina_c_6e23899f"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "11:40",
+      "cas_konec": "13:40",
+      "trajanje": "120 min",
+      "naslov_sl": "Hokej na ledu (M): E. Oilers - Buffalo Sabres , NHL 2026/2027",
+      "naslov_orig": "Hokej: NHL: Edmonton Oilers - Buffalo Sabres",
+      "kategorija": "Šport",
+      "zanr": [
+        "hokej"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/d/c/bcdc01c8-6d0f-4aca-bf0d-d09726f9b412.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782175",
+      "friendly_id": "hokej_na_ledu_m_e_oilers__buffalo_sabres__nhl_2026_2027_b3dd0d68"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "13:40",
+      "cas_konec": "14:40",
+      "trajanje": "60 min",
+      "naslov_sl": "Segunda Division 2026/27: Pregled 16. kroga",
+      "naslov_orig": "Resúmenes LALIGA HyperMotion",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo pregled najboljših trenutkov španske 2. nogometne lige. Vabljeni k ogledu!",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/24/3/0/2430c53d-036b-4eff-8d2d-723bba7ba229.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782176",
+      "friendly_id": "segunda_division_2026_27_pregled_16_kroga_d9df84aa"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "14:40",
+      "cas_konec": "16:35",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Novi Pazar - Crvena z., Srbska liga 2026/2027",
+      "naslov_orig": "Nogomet: Superliga Srbije: Novi Pazar - Crvena zvezda",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Srbska SuperLiga je najmočnejše ligaško nogometno tekmovanje v Srbiji. V njej sodeluje 20 ekip.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6a/2/d/6a2dd323-6d30-46f1-9e45-33947475b158.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1189419859",
+      "friendly_id": "nogomet_m_novi_pazar__crvena_z_srbska_liga_2026_2027_c02a85c8"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "16:35",
+      "cas_konec": "18:20",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (M):  Sesvete - IK Saevehof, EHF Evropska liga 2026/2027, Skupina D",
+      "naslov_orig": "Rokomet: EHF Evropska liga: Sesvete - Savehof",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Vabljeni k ogledu EHF Evropske lige, drugega najmočnejšega tekmovanja za rokometne klube v Evropi.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/18/0/4/180402c6-5e8f-47c1-8e3d-060ea1564a5c.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782178",
+      "friendly_id": "rokomet_m__sesvete__ik_saevehof_ehf_evropska_liga_2026_2027_skupina_d_88d4895f"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "18:20",
+      "cas_konec": "19:05",
+      "trajanje": "45 min",
+      "naslov_sl": "Serie A 2026/27: Pregled 13. kroga",
+      "naslov_orig": "Italian Serie A: Highlights",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo vam pregled tekem in najboljše trenutke iz lige Serie A, najvišje divizije v italijanskem nogometnem sistemu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a2/a/2/a2a2f9bb-3bfb-47e0-8778-b235c489e5dc.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782179",
+      "friendly_id": "serie_a_2026_27_pregled_13_kroga_cd2cabc0"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "19:05",
+      "cas_konec": "21:00",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Nice - Troyes, Ligue 1 2026/2027",
+      "naslov_orig": "Nogomet: Ligue 1: Nice - Troyes",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/0/1/bf0191a7-d5fe-4dfb-a007-f1d0737da5b0.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782180",
+      "friendly_id": "nogomet_m_nice__troyes_ligue_1_2026_2027_505eca9f"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "21:00",
+      "cas_konec": "23:15",
+      "trajanje": "135 min",
+      "naslov_sl": "Nogomet (M): Como - Cremonese, Coppa Italia 2026/2027, Osmina finala",
+      "naslov_orig": "Nogomet: Coppa Italia: Osmina finala: Como - Cremonese",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Vse tekme glavnega italijanskega nogometnega pokala v živo.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/71/1/8/7118b803-b184-4936-a344-6561f442f839.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782181",
+      "zivo": true,
+      "friendly_id": "nogomet_m_como__cremonese_coppa_italia_2026_2027_osmina_finala_49522cd4"
+    },
+    {
+      "datum": "2026-12-02",
+      "dan": "Sreda",
+      "cas": "23:15",
+      "cas_konec": "23:45",
+      "trajanje": "30 min",
+      "naslov_sl": "Ligue 1 2026/27: Pregled 12. kroga",
+      "naslov_orig": "French Ligue 1 Highlights",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte športno oddajo, posvečeno Ligue 1, prvi francoski nogometni ligi.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/12/8/5/1285997c-ac3b-4717-8560-0a4e17d5158e.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1188782182",
+      "friendly_id": "ligue_1_2026_27_pregled_12_kroga_34480df8"
+    },
+    {
+      "datum": "2026-12-08",
+      "dan": "Torek",
+      "cas": "23:35",
+      "cas_konec": "01:20",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (Ž): Poljska - Ukrajina, EHF pokal 2026, Skupina E",
+      "naslov_orig": "Rokomet (Ž): Evropsko prvenstvo: Poljska - Ukrajina",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191430672",
+      "friendly_id": "rokomet_z_poljska__ukrajina_ehf_pokal_2026_skupina_e_b1ebeeab"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "01:20",
+      "cas_konec": "03:15",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Monza - Como, Serie A 2026/2027",
+      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Monza - Como",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9d/4/e/9d4eb9d9-b772-4d60-841f-f043a79e3efd.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448006",
+      "friendly_id": "nogomet_m_monza__como_serie_a_2026_2027_d3891c63"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "03:15",
+      "cas_konec": "05:10",
+      "trajanje": "115 min",
+      "naslov_sl": "Košarka (M): Igokea - Cibona, ABA liga 2026/2027, Skupina A",
+      "naslov_orig": "Košarka: ABA liga: Igokea m:tel - Cibona",
+      "kategorija": "Šport",
+      "zanr": [
+        "košarka"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/00/9/d/009dcd27-ed6a-492c-95bb-7d70ac933a83.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448007",
+      "friendly_id": "kosarka_m_igokea__cibona_aba_liga_2026_2027_skupina_a_5af66197"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "05:10",
+      "cas_konec": "07:05",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Genoa - Torino, Serie A 2026/2027",
+      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Genoa - Torino",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9d/4/e/9d4eb9d9-b772-4d60-841f-f043a79e3efd.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448008",
+      "friendly_id": "nogomet_m_genoa__torino_serie_a_2026_2027_4565d3f1"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "07:05",
+      "cas_konec": "07:55",
+      "trajanje": "50 min",
+      "naslov_sl": "Serie A 2026/27: Pregled 14. kroga",
+      "naslov_orig": "Italian Serie A: Highlights",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo vam pregled tekem in najboljše trenutke iz lige Serie A, najvišje divizije v italijanskem nogometnem sistemu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a2/a/2/a2a2f9bb-3bfb-47e0-8778-b235c489e5dc.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448083",
+      "friendly_id": "serie_a_2026_27_pregled_14_kroga_9d37bbb5"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "07:55",
+      "cas_konec": "09:40",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (Ž): Avstrija - Češka, EHF EURO 2026, Skupina D",
+      "naslov_orig": "Rokomet (Ž): Evropsko prvenstvo: Avstrija - Češka",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448084",
+      "friendly_id": "rokomet_z_avstrija__ceska_ehf_euro_2026_skupina_d_f3f964b0"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "09:40",
+      "cas_konec": "11:35",
+      "trajanje": "115 min",
+      "naslov_sl": "Košarka (M): Sloboda - Sutjeska N., 2. ABA liga 2026/2027",
+      "naslov_orig": "Košarka: 2. ABA liga: Sloboda Užice - Sutjeska",
+      "kategorija": "Šport",
+      "zanr": [
+        "košarka"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "2. ABA liga je regionalno košarkarsko tekmovanje, v katerem se 12 ekip bori za uvrstitev v ligo ABA skozi 22 krogov sezone in final four. ",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/63/b/7/63b7378b-b292-491d-a7b6-453718da478a.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448085",
+      "friendly_id": "kosarka_m_sloboda__sutjeska_n_2_aba_liga_2026_2027_db5b48c0"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "11:35",
+      "cas_konec": "13:20",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (Ž): Grčija - Danska, EHF EURO 2026, Skupina C",
+      "naslov_orig": "Rokomet (Ž): Evropsko prvenstvo: Grčija - Danska",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448086",
+      "friendly_id": "rokomet_z_grcija__danska_ehf_euro_2026_skupina_c_aa2155f4"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "13:20",
+      "cas_konec": "14:20",
+      "trajanje": "60 min",
+      "naslov_sl": "Segunda Division 2026/27: Pregled 17. kroga",
+      "naslov_orig": "Resúmenes LALIGA HyperMotion",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo pregled najboljših trenutkov španske 2. nogometne lige. Vabljeni k ogledu!",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/24/3/0/2430c53d-036b-4eff-8d2d-723bba7ba229.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448087",
+      "friendly_id": "segunda_division_2026_27_pregled_17_kroga_e1374fc5"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "14:20",
+      "cas_konec": "16:15",
+      "trajanje": "115 min",
+      "naslov_sl": "Košarka (M): Bosna S. - Cluj, ABA liga 2026/2027, Skupina B",
+      "naslov_orig": "Košarka: ABA liga: Bosna BH Telecom - UBT Cluj Napoca",
+      "kategorija": "Šport",
+      "zanr": [
+        "košarka"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Mednarodna košarkarska liga, ki združuje najboljše klube iz Slovenije, Hrvaške, Srbije, Bosne in Hercegovine, Severne Makedonije ter Črne gore.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/49/1/5/491576c8-fa27-4842-a9ac-50922155371e.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448088",
+      "friendly_id": "kosarka_m_bosna_s__cluj_aba_liga_2026_2027_skupina_b_2cd3f258"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "16:15",
+      "cas_konec": "18:00",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (Ž): Poljska - Ukrajina, EHF pokal 2026, Skupina E",
+      "naslov_orig": "Rokomet (Ž): Evropsko prvenstvo: Poljska - Ukrajina",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448089",
+      "friendly_id": "rokomet_z_poljska__ukrajina_ehf_pokal_2026_skupina_e_d2226142"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "18:00",
+      "cas_konec": "19:55",
+      "trajanje": "115 min",
+      "naslov_sl": "Nogomet (M): Venezia - Sassuolo, Serie A 2026/2027",
+      "naslov_orig": "Nogomet: italijansko prvenstvo Serie A: Venezia - Sassuolo",
+      "kategorija": "Šport",
+      "zanr": [
+        "nogomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9d/4/e/9d4eb9d9-b772-4d60-841f-f043a79e3efd.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448090",
+      "friendly_id": "nogomet_m_venezia__sassuolo_serie_a_2026_2027_b96182f7"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "19:55",
+      "cas_konec": "20:45",
+      "trajanje": "50 min",
+      "naslov_sl": "Serie A 2026/27: Pregled 14. kroga",
+      "naslov_orig": "Italian Serie A: Highlights",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo vam pregled tekem in najboljše trenutke iz lige Serie A, najvišje divizije v italijanskem nogometnem sistemu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a2/a/2/a2a2f9bb-3bfb-47e0-8778-b235c489e5dc.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448091",
+      "friendly_id": "serie_a_2026_27_pregled_14_kroga_4e1337e3"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "20:45",
+      "cas_konec": "22:30",
+      "trajanje": "105 min",
+      "naslov_sl": "Rokomet (Ž): Avstrija - Češka, EHF EURO 2026, Skupina D",
+      "naslov_orig": "Rokomet (Ž): Evropsko prvenstvo: Avstrija - Češka",
+      "kategorija": "Šport",
+      "zanr": [
+        "rokomet"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f5/6/7/f567e99c-5df7-4672-acfc-642b3b5df090.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448092",
+      "friendly_id": "rokomet_z_avstrija__ceska_ehf_euro_2026_skupina_d_6635f0cf"
+    },
+    {
+      "datum": "2026-12-09",
+      "dan": "Sreda",
+      "cas": "22:30",
+      "cas_konec": "23:20",
+      "trajanje": "50 min",
+      "naslov_sl": "45 minut z Nejcem Vidmarjem: Slavko Vinčić",
+      "naslov_orig": "45 minut z Nejcem Vidmarjem: Slavko Vinčić",
+      "kategorija": "Informativni program",
+      "zanr": [
+        "pogovorna oddaja"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9c/9/4/9c94b9d6-2f8b-4872-bd1b-3572ee2d5616.jpg",
+      "show_id": "CUP_IECOM_ARENASLO3_1191448093"
     }
   ]
 }
