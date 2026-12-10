@@ -1,406 +1,10 @@
 {
   "kanal": "BBC Earth",
   "ch_ext_id": "bbc-earth",
-  "posodobljeno": "2026-12-09 12:26",
-  "od": "2026-12-02",
-  "do": "2026-12-16",
+  "posodobljeno": "2026-12-10 12:26",
+  "od": "2026-12-03",
+  "do": "2026-12-17",
   "oddaje": [
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "00:35",
-      "cas_konec": "01:40",
-      "trajanje": "65 min",
-      "naslov_sl": "S10E2 - Življenje pod ničlo: Mrtva noč",
-      "naslov_orig": "S10E2 - Life Below Zero: The Dead of Night",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Sue Aikens je na sledi smrtonosnemu sovražniku v Kaviku. Hailstonovi opravijo tradicionalno nalogo še pred prihodom zmrzali. Jessie Holmes posodobi svoj oddaljeni tabor. Ricko Dewilde pa se s svojimi najmlajšimi otroki poda na pot skozi divjino.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191456990"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "01:40",
-      "cas_konec": "02:40",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E2 - V divjini z Benom Foglom: Islandija",
-      "naslov_orig": "S8E2 - Where the Wild Men Are with Ben Fogle: Iceland",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben Fogle sreča Dennija Karlssona, nekdanjega filmskega režiserja, ki si je ustvaril dom v višavju vzhodne Islandije in tam odprl center za odkrivanje lokalne zgodovine.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/52/a/7/52a73b76-bb46-42c5-b87a-e4a28c67aaf6.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191456999"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "02:40",
-      "cas_konec": "03:50",
-      "trajanje": "70 min",
-      "naslov_sl": "S1E1 - Perzija: Zgodovina Irana",
-      "naslov_orig": "S1E1 - The Art of Persia",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "",
-      "opis": "V prvi epizodi Samira obišče kraje, ki jih zahodno občinstvo le redko vidi, in razkrije, kako je nastalo Perzijsko cesarstvo, kakšno skrivnostno pisavo so uporabljali njegovi zgodnji prebivalci in kako so mogočni iranski kralji zgradili obsežen imperij, ki je vzbujal zavist antičnega sveta.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c9/4/7/c947272a-905e-49c9-ba93-421ee4839417.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191456996"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "03:50",
-      "cas_konec": "05:00",
-      "trajanje": "70 min",
-      "naslov_sl": "Nasina mega raketa",
-      "naslov_orig": "NASA's Mega Rocket",
-      "kategorija": "Film",
-      "zanr": [
-        "poljudnoznanstveno"
-      ],
-      "leto": "2022",
-      "starostna_omejitev": "12+",
-      "opis": "Nasina raketa SLS je najmočnejša raketa v zgodovini, ki bo astronavte izstrelila do Marsa in še dlje.\r\n\r\nOglejte si raketo SLS agencije NASA, najzmogljivejšo raketo, kar jih obstaja.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9d/6/4/9d64dc12-a0de-400d-a416-69984a280146.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191456994"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "05:00",
-      "cas_konec": "06:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S10E6 - V divjini z Benom Foglom: Azori",
-      "naslov_orig": "S10E6 - Where the Wild Men Are with Ben Fogle: The Azores",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2022",
-      "starostna_omejitev": "",
-      "opis": "Ben obišče otok Flores na Azorih in tam sreča družino, ki živi samozadostno življenje v koči na strmem gorskem pobočju.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/34/9/c/349c9afd-2db1-4a55-aa30-f0d5053a8fe6.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191457001"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "06:00",
-      "cas_konec": "07:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E2 - V divjini z Benom Foglom: Islandija",
-      "naslov_orig": "S8E2 - Where the Wild Men Are with Ben Fogle: Iceland",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben Fogle sreča Dennija Karlssona, nekdanjega filmskega režiserja, ki si je ustvaril dom v višavju vzhodne Islandije in tam odprl center za odkrivanje lokalne zgodovine.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/52/a/7/52a73b76-bb46-42c5-b87a-e4a28c67aaf6.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462971"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "07:00",
-      "cas_konec": "08:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E9 - Življenje pod ničlo: Kritična točka",
-      "naslov_orig": "S2E9 - Life Below Zero: Breaking Point",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2014",
-      "starostna_omejitev": "",
-      "opis": "Sue zapusti tabor in odpotuje v Deadhorse, najbližje mesto, da bi prevzela novo osemkolesno terensko vozilo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/0a/2/0/0a206a98-fc50-426c-9b19-25cf5116dcf5.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462979"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "08:00",
-      "cas_konec": "09:05",
-      "trajanje": "65 min",
-      "naslov_sl": "S1E1 - James May: Veliki raziskovalci",
-      "naslov_orig": "S1E1 - James May's Great Explorers: Columbus",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "",
-      "opis": "Dolgo pred pojavom nogometa in rock'n'rolla so bili zvezdniki svojega časa - raziskovalci. Tvegali so svoja življenja, da bi pluli do obzorja ter v temno, vlažno Evropo prinašali nepredstavljive zaklade. James May v tej zanimivi seriji oriše potovanja treh legendarnih raziskovalcev. Najprej predstavi življenje Krištofa Kolumba, ki si je prizadeval pripluti v Azijo, a je pristal povsem drugje – in s tem za vedno spremenil svet. Nato oriše življenje sira Walterja Raleigha, najbolj slavnega moškega elizabetinske Anglije, ki je Evropi predstavil krompir in tobak ter se odpravil v Ameriko z namenom ustanoviti prvo angleško kolonijo – ter pogorel. Nazadnje se James loti potovanja kapitana Cooka, ki je potoval dlje kot kdorkoli pred njim ter medtem zapolnil tretjino svetovnega zemljevida. Za seboj je pustil izjemno in kompleksno zapuščino, ki je razširila meje znanosti – ter imperija.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bd/e/8/bde8e25b-149f-4a88-ab53-8f8503cc1031.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462980"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "09:05",
-      "cas_konec": "10:05",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E1 - Epizoda 1",
-      "naslov_orig": "S1E1 - The Secret Life of Trees: The Early Years",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "0+",
-      "opis": "Tudi najmogočnejši hrast začne pot kot mali želod. Odkrivamo, kako iz drobnih semen zrasejo odrasla drevesa. Manj kot eno seme od tisoč doseže zrelost, zato so njegova prva leta najnevarnejše obdobje.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/25/8/f/258f09ec-7923-4b51-bde1-a60748c4c6d8.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462967"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "10:05",
-      "cas_konec": "11:15",
-      "trajanje": "70 min",
-      "naslov_sl": "S4E4 - Slavna potovanja po evropskih železnicah: Iz Aten v Solun",
-      "naslov_orig": "S4E4 - Great Continental Railway Journeys: Athens to Thessaloniki",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2015",
-      "starostna_omejitev": "12+",
-      "opis": "Pozor, vkrcavanje se začenja! Michael Portillo se, oborožen s svojim zvestim Bradshawovim železniškim vodnikom, poda na raziskovanje najlepših in najbolj očarljivih evropskih regij ter odkriva, kako so železnice oblikovale našo celino. V tej sezoni Michael potovanje začne na vzhodu in se odpravi po najbolj eksotičnem delu poti Orient Ekspresa preko Balkana proti Istanbulu. Obiskal bo tudi Italijo, kjer bo v športnem avtomobilu Maserati iz prve roke doživel nacionalno strast do hitrosti, nato pa se bo podal globoko v Črni gozd, da bi odkril srž Nemčije.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/37/1/1/37110b3e-d353-453c-b93b-26fe6b6e5eb5.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462972"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "11:15",
-      "cas_konec": "12:25",
-      "trajanje": "70 min",
-      "naslov_sl": "S2E4 - 4 epizoda",
-      "naslov_orig": "S2E4 - Wilderness with Simon Reeve: Mongolia",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "12+",
-      "opis": "Simon Reeve se poda na skoraj 5000 kilometrov dolgo pot čez mongolske puščave, prostrane ravnice in gore, kjer išče snežne leoparde ter spoznava nomade, ki lovijo z orli.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2d/7/c/2d7c1c92-7422-47de-a15d-336fbe400f26.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462985"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "12:25",
-      "cas_konec": "13:40",
-      "trajanje": "75 min",
-      "naslov_sl": "S1E2 - James May: Veliki raziskovalci: Sir Walter Raleigh",
-      "naslov_orig": "S1E2 - James May's Great Explorers: Sir Walter Raleigh",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "",
-      "opis": "Dolgo pred pojavom nogometa in rock'n'rolla so bili zvezdniki svojega časa - raziskovalci. Tvegali so svoja življenja, da bi pluli do obzorja ter v temno, vlažno Evropo prinašali nepredstavljive zaklade. James May v tej zanimivi seriji oriše potovanja treh legendarnih raziskovalcev. Najprej predstavi življenje Krištofa Kolumba, ki si je prizadeval pripluti v Azijo, a je pristal povsem drugje – in s tem za vedno spremenil svet. Nato oriše življenje sira Walterja Raleigha, najbolj slavnega moškega elizabetinske Anglije, ki je Evropi predstavil krompir in tobak ter se odpravil v Ameriko z namenom ustanoviti prvo angleško kolonijo – ter pogorel. Nazadnje se James loti potovanja kapitana Cooka, ki je potoval dlje kot kdorkoli pred njim ter medtem zapolnil tretjino svetovnega zemljevida. Za seboj je pustil izjemno in kompleksno zapuščino, ki je razširila meje znanosti – ter imperija.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bd/e/8/bde8e25b-149f-4a88-ab53-8f8503cc1031.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462981"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "13:40",
-      "cas_konec": "14:40",
-      "trajanje": "60 min",
-      "naslov_sl": "S5E12 - Življenje pod ničlo: Ujeti kraja",
-      "naslov_orig": "S5E12 - Life Below Zero: The Thaw: To Catch a King",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "12+",
-      "opis": "V poletnih mesecih morajo Aljaščani izkoristiti tekoče reke za lov na ribe. Nekateri drugi medtem izkoristijo to priložnost za iznajdbo novih načinov bolj učinkovitega nabiranja dobrin.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3e/3/5/3e35e585-4147-4350-8d91-7debb7a3a23b.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462968"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "14:40",
-      "cas_konec": "15:50",
-      "trajanje": "70 min",
-      "naslov_sl": "S10E7 - V divjini z Benom Foglom: Dorset",
-      "naslov_orig": "S10E7 - Where the Wild Men Are with Ben Fogle: Dorset",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2022",
-      "starostna_omejitev": "",
-      "opis": "Ben odpotuje v Dorset, kjer preživi teden dni z nekdanjim vojaškim padalcem Chrisom, ki je zadnjih pet let pohajkoval po britanski obali, našel ljubezen in zbral več tisoč funtov za dobrodelne namene.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/aa/d/5/aad53d40-64c3-4e32-81c3-e6596fff87a5.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462970"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "15:50",
-      "cas_konec": "16:55",
-      "trajanje": "65 min",
-      "naslov_sl": "S4E5 - Slavna potovanja po evropskih železnicah: Iz Schwarzwalda v Hannover",
-      "naslov_orig": "S4E5 - Great Continental Railway Journeys: The Black Forest to Hannover",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2012",
-      "starostna_omejitev": "12+",
-      "opis": "Michael Portillo se poda globoko v Črni gozd, da bi odkril srž Nemčije, ter raziskuje, kako je pravljica o Janku in Metki pomagala poenotiti narod.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f0/0/b/f00b50bc-b1e4-414a-a036-c36d27925cd7.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462982"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "16:55",
-      "cas_konec": "17:55",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E2 - Epizoda 2",
-      "naslov_orig": "S1E2 - The Secret Life of Trees: Adulthood",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "0+",
-      "opis": "Ljudje se pogosto borimo z neizogibnostjo staranja, drevesa pa so izpopolnila umetnost dostojanstvenega staranja. Odkrivamo, kako osupljive stvari počnejo zrela drevesa, da bi preživela - in pri tem celo sodelujejo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/0f/1/f/0f1f1315-c329-46e2-b253-3ee4c14cc086.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462976"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "17:55",
-      "cas_konec": "19:00",
-      "trajanje": "65 min",
-      "naslov_sl": "S2E4 - 4 epizoda",
-      "naslov_orig": "S2E4 - Wilderness with Simon Reeve: Mongolia",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "12+",
-      "opis": "Simon Reeve se poda na skoraj 5000 kilometrov dolgo pot čez mongolske puščave, prostrane ravnice in gore, kjer išče snežne leoparde ter spoznava nomade, ki lovijo z orli.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2d/7/c/2d7c1c92-7422-47de-a15d-336fbe400f26.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462986"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "19:00",
-      "cas_konec": "20:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S10E3 - Življenje pod ničlo",
-      "naslov_orig": "S10E3 - Life Below Zero: Frigid Fortitudes",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Nad Aljasko se spusti zima in njeni prebivalci morajo ohraniti zdrav razum v boju z naravo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462977"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "20:00",
-      "cas_konec": "21:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E3 - V divjini z Benom Foglom: Severna Irska",
-      "naslov_orig": "S8E3 - Where the Wild Men Are with Ben Fogle: Northern Ireland",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben potuje po divji obali Severne Irske do odročnega otoka Rathlin, kjer se pridruži 41-letnemu Rauriju Morganu, nekdanjemu vodji kadrovske službe.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6a/1/5/6a157a89-9e67-4557-bf06-c62c4a12891a.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462975"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "21:00",
-      "cas_konec": "22:25",
-      "trajanje": "85 min",
-      "naslov_sl": "S1E1 - Epizoda 1",
-      "naslov_orig": "S1E1 - Scandinavia with Simon Reeve",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "12+",
-      "opis": "Prvi del Simonovega potovanja po Skandinaviji ga popelje od čudovitega arhipelaga Svalbarda, ki označuje najbolj severno točko Norveške, proti jugu v čarobno zasneženo Laponsko.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b1/1/6/b116c72b-2385-43a5-9a21-25087c01cc80.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462983"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "22:25",
-      "cas_konec": "23:25",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E6 - Epizoda 6",
-      "naslov_orig": "S1E6 - Hurricane Man: Super Typhoon Mangkhut",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Josh in Oli najdeta zasilno zatočišče med divjanjem super tajfuna Mangkhuta na Filipinih, medtem ko orkan Florence še naprej pustoši v Severni Karolini.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a6/e/4/a6e44765-8047-4fa0-8368-67be36b22c6c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462965"
-    },
-    {
-      "datum": "2026-12-02",
-      "dan": "Sreda",
-      "cas": "23:25",
-      "cas_konec": "00:30",
-      "trajanje": "65 min",
-      "naslov_sl": "S12E19 - 19. epizoda",
-      "naslov_orig": "S12E19 - Life Below Zero: A New Reality",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Spreminjanje pokrajine in vedenja živali ogroža preživetje prebivalcev Aljaske.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/75/a/1/75a111b1-c491-4a56-a849-3122a3ff5318.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191462984"
-    },
     {
       "datum": "2026-12-03",
       "dan": "Četrtek",
@@ -832,438 +436,6 @@
       "opis": "Ben potuje od Strome do Swone, ki so jo prvi poselili Vikingi, in nato do visokih prazgodovinskih pečin otočja St. Kilda, najbolj odmaknjenega izgubljenega sveta Škotske.",
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/4/c/bc4c6933-205a-4f3c-8224-6e70922ca4f9.jpg",
       "show_id": "CUP_IECOM_BBCEARTH_1191489389"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "00:25",
-      "cas_konec": "01:25",
-      "trajanje": "60 min",
-      "naslov_sl": "S10E8 - Življenje pod ničlo: Težke lekcije, dolgotrajni vtisi",
-      "naslov_orig": "S10E8 - Life Below Zero: Hard Lessons, Lasting Impressions",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Aljaščani se podajo v divjino na lov, da bi preživeli še zadnji del neizprosne zime.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597818"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "01:25",
-      "cas_konec": "02:25",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E8 - V divjini z Benom Foglom: Suffolk",
-      "naslov_orig": "S8E8 - Where the Wild Men Are with Ben Fogle: Suffolk",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben odpotuje v odmaknjeno gozdnato območje na podeželju Suffolka, da bi teden dni preživel s 50-letnim posebnežem Willom, ki bi ga lahko opisali kot pravega britanskega jamskega človeka. Ben se vživi v Willov kamenodobni način življenja sredi gozda.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/b/a/dcba4e34-71c6-4c02-9278-512b253a3f78.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597831"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "02:25",
-      "cas_konec": "03:45",
-      "trajanje": "80 min",
-      "naslov_sl": "S1E2 - Epizoda 2",
-      "naslov_orig": "S1E2 - Scandinavia with Simon Reeve",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2025",
-      "starostna_omejitev": "12+",
-      "opis": "Drugi del Simonove poti ga popelje od čudovitih norveških fjordov preko Severnega Atlantika do Islandije, izvorne dežele ognja in ledu. To je svet skrajnosti in protislovij.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/af/5/5/af55577f-ca6e-4c60-9ced-58bb10100529.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597834"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "03:45",
-      "cas_konec": "04:45",
-      "trajanje": "60 min",
-      "naslov_sl": "S1E7 - Epizoda 7",
-      "naslov_orig": "S1E7 - Hurricane Man: Hurricane Willa",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2019",
-      "starostna_omejitev": "12+",
-      "opis": "Josh in filmarka Caroline v pripravljenosti pričakujeta orkan Willa, ki drvi proti Sinaloi na zahodni obali Mehike, medtem ko je James soočen z mučno odločitvijo glede njegove lastne varnosti.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d9/7/1/d971dfb2-2f6b-4f8e-afb1-30c2de4c48d0.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597819"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "04:45",
-      "cas_konec": "05:25",
-      "trajanje": "40 min",
-      "naslov_sl": "S4E6 - Smrtonosnih 60: Ekvador",
-      "naslov_orig": "S4E6 - Deadly 60: Ecuador Oceans",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "",
-      "opis": "Steve odpotuje v Ekvador na potapljanje z orjaško manto. Steve izkoristi tudi edinstveno priložnost za ogled največjega mladička na planetu in reši želvo iz ribiške mreže.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/cd/4/4/cd4475ee-1b7e-4eb5-8643-e11fb3afd144.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597838"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "05:25",
-      "cas_konec": "06:00",
-      "trajanje": "35 min",
-      "naslov_sl": "S2E8 - David Attenborough: Naravne skrivnosti: Predice in tkalci",
-      "naslov_orig": "S2E8 - Natural Curiosities: Spinners and Weavers",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2013",
-      "starostna_omejitev": "",
-      "opis": "David Attenborough raziskuje bitja, ki predejo in tkejo, in sicer skozi prizmo zgodovine svilogojstva in njenih romantičnih začetkov na Kitajskem.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/c/e/bcce2b94-01b0-47b8-98fd-af923c16a04e.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191597836"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "06:00",
-      "cas_konec": "07:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E8 - V divjini z Benom Foglom: Suffolk",
-      "naslov_orig": "S8E8 - Where the Wild Men Are with Ben Fogle: Suffolk",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben odpotuje v odmaknjeno gozdnato območje na podeželju Suffolka, da bi teden dni preživel s 50-letnim posebnežem Willom, ki bi ga lahko opisali kot pravega britanskega jamskega človeka. Ben se vživi v Willov kamenodobni način življenja sredi gozda.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/b/a/dcba4e34-71c6-4c02-9278-512b253a3f78.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601038"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "07:00",
-      "cas_konec": "08:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S2E15 - Življenje pod ničlo: Priložnost trka na vrata",
-      "naslov_orig": "S2E15 - Life Below Zero: Opportunity Knocks",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2014",
-      "starostna_omejitev": "",
-      "opis": "Po izpadu elektrike v Kaviku ostane Sue Aikens brez komunikacijske povezave, medtem pa se Glenn Villeneuve odpravi na najpomembnejši lov leta.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2d/e/3/2de3a154-b2d0-4719-b9d1-8940ca56f9b2.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601028"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "08:00",
-      "cas_konec": "09:10",
-      "trajanje": "70 min",
-      "naslov_sl": "S1E4 - 4. epizoda",
-      "naslov_orig": "S1E4 - Revolutions: Ideas That Changed The World: The Telescope",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "0+",
-      "opis": "Teleskop je izum, ki nam je omogočil odkrivanje vesolja.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d6/3/c/d63c5cc0-b905-4dad-b9d3-0d50a9694b98.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601039"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "09:10",
-      "cas_konec": "10:15",
-      "trajanje": "65 min",
-      "naslov_sl": "S1E3 - Epizoda 3",
-      "naslov_orig": "S1E3 - Big Cats 24/7",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2024",
-      "starostna_omejitev": "0+",
-      "opis": "Po boju z vsiljivci si samci ližejo rane, medtem pa so samice z mladiči v ranljivem položaju. Leopardka Xudum tvega, da bi našla partnerja.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2a/7/0/2a704df3-68d4-41d1-9434-38d2abd7b55e.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601046"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "10:15",
-      "cas_konec": "11:15",
-      "trajanje": "60 min",
-      "naslov_sl": "S4E3 - Najnevarnejše ceste na svetu: Lesotho",
-      "naslov_orig": "S4E3 - Dangerous Roads: Lesotho",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "",
-      "opis": "\"Samooklicani \"\"ljubitelj zaprtih prostorov\"\" Phil Wang povabi najboljšega prijatelja Pierra Novellieja - ki mu prav tako ne ležijo aktivnosti na prostem - na izlet v afriško kraljestvo na nebu.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d2/2/8/d2287851-bef4-4053-9ff4-21e39788b45c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601037"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "11:15",
-      "cas_konec": "11:30",
-      "trajanje": "15 min",
-      "naslov_sl": "S1E3 - Snemanje Azije",
-      "naslov_orig": "S1E3 - Asia: Making Of",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2024",
-      "starostna_omejitev": "",
-      "opis": "Dokumentarna serija o azijskih živalih, ki je nastajala skoraj štiri leta, je zahtevala izjemen ustvarjalni in logistični napor. Snemalne odprave so obiskale najodročnejše kotičke celine - od ledenih vrhov Himalaje do tropskih gozdov, od najbogatejših morij do najbolj sušnih puščav.\n\nSnemanje je razkrilo veličastne prizore iz živalskega sveta in presenetljive drame, tudi na naseljenih območjih, kjer živali sobivajo z ljudmi. Vse to je terjalo mesece priprav, potrpežljivosti in tesno sodelovanje z domačini.\n\nSerija ne prikazuje le narave, temveč tudi odnos ljudi do nje in izzive, ki jih prinaša današnji čas, denimo urbanizacijo in podnebne spremembe. Oddaja prikaže zgodbe iz zakulisja, ki razkrivajo veličino in krhkost azijske divjine ter njen pomen za prihodnost.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/2/3/6123727a-d1a8-449a-9c3d-563299089d86.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601047"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "11:30",
-      "cas_konec": "12:40",
-      "trajanje": "70 min",
-      "naslov_sl": "Attenborough in rajske ptice",
-      "naslov_orig": "Attenborough's Paradise Birds",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2014",
-      "starostna_omejitev": "",
-      "opis": "David Attenborough pripoveduje o svoji vseživljenjski strasti - rajskih pticah. Predstavi mite in legende, ki spremljajo njihovo odkritje pred 500 leti, ter najnovejše osupljive posnetke teh izjemnih ptic.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/12/6/0/12604bd9-2a64-450e-920a-52c9e01c5d94.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601048"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "12:40",
-      "cas_konec": "13:50",
-      "trajanje": "70 min",
-      "naslov_sl": "S1E5 - 5. epizoda",
-      "naslov_orig": "S1E5 - Revolutions: Ideas That Changed The World: The Car",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "0+",
-      "opis": "Avtomobil je človeku prinesel svobodo gibanja in dodobra spremenil svet.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/4/6/c146cbc9-8035-47bd-920b-24b84c7465dd.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601040"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "13:50",
-      "cas_konec": "14:50",
-      "trajanje": "60 min",
-      "naslov_sl": "S6E2 - Življenje pod ničlo: Konec vrvi",
-      "naslov_orig": "S6E2 - Life Below Zero: End of the Rope",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2017",
-      "starostna_omejitev": "12+",
-      "opis": "Da bi preživeli čedalje slabše razmere na Arktiki, morajo Aljaščani uspešno končati opravila, ki jih bodo ohranjala korak pred zimskim gnevom. Glenn Villeneuve lovi jelene, da bi ohranil svojo družino sito čez preostanek zime.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601049"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "14:50",
-      "cas_konec": "15:50",
-      "trajanje": "60 min",
-      "naslov_sl": "S11E1 - V divjini z Benom Foglom: Norveška",
-      "naslov_orig": "S11E1 - Where the Wild Men Are with Ben Fogle: Norway",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2024",
-      "starostna_omejitev": "",
-      "opis": "Ben obišče otok na robu sveta ob arktični obali Norveške, kjer spozna Eleno, nekdanjo mirovnico na misijah na Bližnjem vzhodu, ki si je tukaj ustvarila sanjski dom.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/8c/c/7/8cc76880-456e-4263-81f5-4ecaccca8384.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601035"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "15:50",
-      "cas_konec": "16:45",
-      "trajanje": "55 min",
-      "naslov_sl": "S4E4 - Najnevarnejše ceste na svetu: Avstralija",
-      "naslov_orig": "S4E4 - World's Most Dangerous Roads: Australia",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2023",
-      "starostna_omejitev": "",
-      "opis": "Igralec Stephen Mangan in komičarka Lara Ricote, ki se ne poznata od prej, poskusita skupaj doseči skrajno severno točko Avstralije.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a1/b/a/a1ba418e-1e16-48eb-8324-99ec9e76ec8b.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601050"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "16:45",
-      "cas_konec": "17:50",
-      "trajanje": "65 min",
-      "naslov_sl": "S1E4 - Epizoda 4",
-      "naslov_orig": "S1E4 - Big Cats 24/7",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2024",
-      "starostna_omejitev": "0+",
-      "opis": "Poplave so spremenile pokrajino Okavangove delte, kar prinaša nove izzive za velike mačke. Levji mladiči pridejo prvič v stik z vodo in nevarnostmi, ki jih ta prinaša.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/cd/a/9/cda95361-ec76-409e-9a78-539165354654.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601045"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "17:50",
-      "cas_konec": "19:00",
-      "trajanje": "70 min",
-      "naslov_sl": "Attenborough in čudež pesmi",
-      "naslov_orig": "Attenborough's Wonder of Song",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2022",
-      "starostna_omejitev": "12+",
-      "opis": "Sir David Attenborough vzame pod drobnogled sedem najbolj izjemnih zvokov naravnega sveta in preuči njihov pomen v življenju teh živalskih vrst.\r\n\r\nSir David Attenborough prisluhne izjemnim zvokom naravnega sveta. Vabljeni na festival na prostem s pesmimi razmnoževanja in borbe za preživetje. Toda ali teh zvokov kmalu več ne bomo imeli priložnosti slišati?",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/7/c/047cca3e-77aa-4a09-8c03-05efaf33c95b.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601029"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "19:00",
-      "cas_konec": "20:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S10E9 - Življenje pod ničlo: Strahu ni mogoče spremeniti",
-      "naslov_orig": "S10E9 - Life Below Zero: Can't Change the Fear",
-      "kategorija": "Razvedrilni program",
-      "zanr": [
-        "resničnostna oddaja"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Aljaščani pozdravijo spremembe, ko začne popuščati zimski ledeni objem na Arktiki.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601041"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "20:00",
-      "cas_konec": "21:00",
-      "trajanje": "60 min",
-      "naslov_sl": "S8E9 - V divjini z Benom Foglom: Otok Erraid",
-      "naslov_orig": "S8E9 - Where the Wild Men Are with Ben Fogle: Isle of Erraid - Scottish Hebrides",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2021",
-      "starostna_omejitev": "",
-      "opis": "Ben odpotuje na edinstveni majhen otok v škotskih Hebridih, kjer sreča nekdanjega socialnega delavca Philipa, ki se je odločil za nov način življenja v majhni alternativni skupnosti.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a8/3/1/a831dc67-3760-4611-b742-73753eb9662e.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601030"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "21:00",
-      "cas_konec": "22:15",
-      "trajanje": "75 min",
-      "naslov_sl": "S1E5 - Evolucija",
-      "naslov_orig": "S1E5 - Evolution: The Horse",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Kako je konj postal tako hiter? Chris Packham raziskuje evolucijski razvoj mišic, srca in okončin, zaradi katerih je konj postal ena najbolj atletskih živali na svetu.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bf/4/6/bf46d05a-010b-4cc1-b510-631643479f87.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601043"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "22:15",
-      "cas_konec": "23:25",
-      "trajanje": "70 min",
-      "naslov_sl": "S1E2 - Perzija: Zgodovina Irana",
-      "naslov_orig": "S1E2 - The Art of Persia",
-      "kategorija": "Dokumentarni program",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "2020",
-      "starostna_omejitev": "",
-      "opis": "Samira Ahmed razkriva, kako je Iranu kljub arabski osvojitvi Perzije uspelo ohraniti svoj edinstveni jezik in kulturo.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/e/c/61ecfc1f-c908-490b-a90b-2e920d1d3f95.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601032"
-    },
-    {
-      "datum": "2026-12-10",
-      "dan": "Četrtek",
-      "cas": "23:25",
-      "cas_konec": "00:50",
-      "trajanje": "85 min",
-      "naslov_sl": "S1E1 - Svetovi vulkanov",
-      "naslov_orig": "S1E1 - Solar System: Volcano Worlds",
-      "kategorija": "Nadaljevanka/Nanizanka",
-      "zanr": [
-        "dokumentarec"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "0+",
-      "opis": "Profesor Brian Cox raziskuje planete in lune, prekrite z vulkani.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/57/2/3/57237667-8030-4dd9-8451-b7378f910722.jpg",
-      "show_id": "CUP_IECOM_BBCEARTH_1191601034"
     },
     {
       "datum": "2026-12-11",
@@ -5800,6 +4972,834 @@
       "opis": "Pridružite se nam pri potovanju v najbolj severno mesto na planetu in srečajte nenavadne prebivalce tega izoliranega kraja sredi osupljive divjine otočja Svalbard.",
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f3/2/a/f32aa1ef-f488-483e-b7bd-5085053a94a7.jpg",
       "show_id": "CUP_IECOM_BBCEARTH_1192283850"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "00:25",
+      "cas_konec": "01:25",
+      "trajanje": "60 min",
+      "naslov_sl": "S10E8 - Življenje pod ničlo: Težke lekcije, dolgotrajni vtisi",
+      "naslov_orig": "S10E8 - Life Below Zero: Hard Lessons, Lasting Impressions",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Aljaščani se podajo v divjino na lov, da bi preživeli še zadnji del neizprosne zime.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597818"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "01:25",
+      "cas_konec": "02:25",
+      "trajanje": "60 min",
+      "naslov_sl": "S8E8 - V divjini z Benom Foglom: Suffolk",
+      "naslov_orig": "S8E8 - Where the Wild Men Are with Ben Fogle: Suffolk",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Ben odpotuje v odmaknjeno gozdnato območje na podeželju Suffolka, da bi teden dni preživel s 50-letnim posebnežem Willom, ki bi ga lahko opisali kot pravega britanskega jamskega človeka. Ben se vživi v Willov kamenodobni način življenja sredi gozda.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/b/a/dcba4e34-71c6-4c02-9278-512b253a3f78.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597831"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "02:25",
+      "cas_konec": "03:45",
+      "trajanje": "80 min",
+      "naslov_sl": "S1E2 - Epizoda 2",
+      "naslov_orig": "S1E2 - Scandinavia with Simon Reeve",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "12+",
+      "opis": "Drugi del Simonove poti ga popelje od čudovitih norveških fjordov preko Severnega Atlantika do Islandije, izvorne dežele ognja in ledu. To je svet skrajnosti in protislovij.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/af/5/5/af55577f-ca6e-4c60-9ced-58bb10100529.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597834"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "03:45",
+      "cas_konec": "04:45",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E7 - Epizoda 7",
+      "naslov_orig": "S1E7 - Hurricane Man: Hurricane Willa",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "12+",
+      "opis": "Josh in filmarka Caroline v pripravljenosti pričakujeta orkan Willa, ki drvi proti Sinaloi na zahodni obali Mehike, medtem ko je James soočen z mučno odločitvijo glede njegove lastne varnosti.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d9/7/1/d971dfb2-2f6b-4f8e-afb1-30c2de4c48d0.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597819"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "04:45",
+      "cas_konec": "05:25",
+      "trajanje": "40 min",
+      "naslov_sl": "S4E6 - Smrtonosnih 60: Ekvador",
+      "naslov_orig": "S4E6 - Deadly 60: Ecuador Oceans",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "",
+      "opis": "Steve odpotuje v Ekvador na potapljanje z orjaško manto. Steve izkoristi tudi edinstveno priložnost za ogled največjega mladička na planetu in reši želvo iz ribiške mreže.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/cd/4/4/cd4475ee-1b7e-4eb5-8643-e11fb3afd144.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597838"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "05:25",
+      "cas_konec": "06:00",
+      "trajanje": "35 min",
+      "naslov_sl": "S2E8 - David Attenborough: Naravne skrivnosti: Predice in tkalci",
+      "naslov_orig": "S2E8 - Natural Curiosities: Spinners and Weavers",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "David Attenborough raziskuje bitja, ki predejo in tkejo, in sicer skozi prizmo zgodovine svilogojstva in njenih romantičnih začetkov na Kitajskem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/bc/c/e/bcce2b94-01b0-47b8-98fd-af923c16a04e.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191597836"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "06:00",
+      "cas_konec": "07:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S8E8 - V divjini z Benom Foglom: Suffolk",
+      "naslov_orig": "S8E8 - Where the Wild Men Are with Ben Fogle: Suffolk",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Ben odpotuje v odmaknjeno gozdnato območje na podeželju Suffolka, da bi teden dni preživel s 50-letnim posebnežem Willom, ki bi ga lahko opisali kot pravega britanskega jamskega človeka. Ben se vživi v Willov kamenodobni način življenja sredi gozda.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/b/a/dcba4e34-71c6-4c02-9278-512b253a3f78.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601038"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "07:00",
+      "cas_konec": "08:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E15 - Življenje pod ničlo: Priložnost trka na vrata",
+      "naslov_orig": "S2E15 - Life Below Zero: Opportunity Knocks",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2014",
+      "starostna_omejitev": "",
+      "opis": "Po izpadu elektrike v Kaviku ostane Sue Aikens brez komunikacijske povezave, medtem pa se Glenn Villeneuve odpravi na najpomembnejši lov leta.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2d/e/3/2de3a154-b2d0-4719-b9d1-8940ca56f9b2.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601028"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "08:00",
+      "cas_konec": "09:10",
+      "trajanje": "70 min",
+      "naslov_sl": "S1E4 - 4. epizoda",
+      "naslov_orig": "S1E4 - Revolutions: Ideas That Changed The World: The Telescope",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "0+",
+      "opis": "Teleskop je izum, ki nam je omogočil odkrivanje vesolja.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d6/3/c/d63c5cc0-b905-4dad-b9d3-0d50a9694b98.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601039"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "09:10",
+      "cas_konec": "10:15",
+      "trajanje": "65 min",
+      "naslov_sl": "S1E3 - Epizoda 3",
+      "naslov_orig": "S1E3 - Big Cats 24/7",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "0+",
+      "opis": "Po boju z vsiljivci si samci ližejo rane, medtem pa so samice z mladiči v ranljivem položaju. Leopardka Xudum tvega, da bi našla partnerja.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2a/7/0/2a704df3-68d4-41d1-9434-38d2abd7b55e.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601046"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "10:15",
+      "cas_konec": "11:15",
+      "trajanje": "60 min",
+      "naslov_sl": "S4E3 - Najnevarnejše ceste na svetu: Lesotho",
+      "naslov_orig": "S4E3 - Dangerous Roads: Lesotho",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "",
+      "opis": "\"Samooklicani \"\"ljubitelj zaprtih prostorov\"\" Phil Wang povabi najboljšega prijatelja Pierra Novellieja - ki mu prav tako ne ležijo aktivnosti na prostem - na izlet v afriško kraljestvo na nebu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d2/2/8/d2287851-bef4-4053-9ff4-21e39788b45c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601037"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "11:15",
+      "cas_konec": "11:30",
+      "trajanje": "15 min",
+      "naslov_sl": "S1E3 - Snemanje Azije",
+      "naslov_orig": "S1E3 - Asia: Making Of",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "",
+      "opis": "Dokumentarna serija o azijskih živalih, ki je nastajala skoraj štiri leta, je zahtevala izjemen ustvarjalni in logistični napor. Snemalne odprave so obiskale najodročnejše kotičke celine - od ledenih vrhov Himalaje do tropskih gozdov, od najbogatejših morij do najbolj sušnih puščav.\n\nSnemanje je razkrilo veličastne prizore iz živalskega sveta in presenetljive drame, tudi na naseljenih območjih, kjer živali sobivajo z ljudmi. Vse to je terjalo mesece priprav, potrpežljivosti in tesno sodelovanje z domačini.\n\nSerija ne prikazuje le narave, temveč tudi odnos ljudi do nje in izzive, ki jih prinaša današnji čas, denimo urbanizacijo in podnebne spremembe. Oddaja prikaže zgodbe iz zakulisja, ki razkrivajo veličino in krhkost azijske divjine ter njen pomen za prihodnost.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/2/3/6123727a-d1a8-449a-9c3d-563299089d86.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601047"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "11:30",
+      "cas_konec": "12:40",
+      "trajanje": "70 min",
+      "naslov_sl": "Attenborough in rajske ptice",
+      "naslov_orig": "Attenborough's Paradise Birds",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2014",
+      "starostna_omejitev": "",
+      "opis": "David Attenborough pripoveduje o svoji vseživljenjski strasti - rajskih pticah. Predstavi mite in legende, ki spremljajo njihovo odkritje pred 500 leti, ter najnovejše osupljive posnetke teh izjemnih ptic.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/12/6/0/12604bd9-2a64-450e-920a-52c9e01c5d94.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601048"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "12:40",
+      "cas_konec": "13:50",
+      "trajanje": "70 min",
+      "naslov_sl": "S1E5 - 5. epizoda",
+      "naslov_orig": "S1E5 - Revolutions: Ideas That Changed The World: The Car",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "0+",
+      "opis": "Avtomobil je človeku prinesel svobodo gibanja in dodobra spremenil svet.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/4/6/c146cbc9-8035-47bd-920b-24b84c7465dd.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601040"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "13:50",
+      "cas_konec": "14:50",
+      "trajanje": "60 min",
+      "naslov_sl": "S6E2 - Življenje pod ničlo: Konec vrvi",
+      "naslov_orig": "S6E2 - Life Below Zero: End of the Rope",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "12+",
+      "opis": "Da bi preživeli čedalje slabše razmere na Arktiki, morajo Aljaščani uspešno končati opravila, ki jih bodo ohranjala korak pred zimskim gnevom. Glenn Villeneuve lovi jelene, da bi ohranil svojo družino sito čez preostanek zime.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601049"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "14:50",
+      "cas_konec": "15:50",
+      "trajanje": "60 min",
+      "naslov_sl": "S11E1 - 1 epizoda",
+      "naslov_orig": "S11E1 - Where the Wild Men Are with Ben Fogle: Norway",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "0+",
+      "opis": "Ben obišče otok na robu sveta ob arktični obali Norveške, kjer spozna Eleno, nekdanjo mirovnico na misijah na Bližnjem vzhodu, ki si je tukaj ustvarila sanjski dom.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/32/4/3/324399d2-2a72-4048-b7d0-246d699f210f.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601035"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "15:50",
+      "cas_konec": "16:45",
+      "trajanje": "55 min",
+      "naslov_sl": "S4E4 - Najnevarnejše ceste na svetu: Avstralija",
+      "naslov_orig": "S4E4 - World's Most Dangerous Roads: Australia",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2023",
+      "starostna_omejitev": "",
+      "opis": "Igralec Stephen Mangan in komičarka Lara Ricote, ki se ne poznata od prej, poskusita skupaj doseči skrajno severno točko Avstralije.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a1/b/a/a1ba418e-1e16-48eb-8324-99ec9e76ec8b.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601050"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "16:45",
+      "cas_konec": "17:50",
+      "trajanje": "65 min",
+      "naslov_sl": "S1E4 - Epizoda 4",
+      "naslov_orig": "S1E4 - Big Cats 24/7",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "0+",
+      "opis": "Poplave so spremenile pokrajino Okavangove delte, kar prinaša nove izzive za velike mačke. Levji mladiči pridejo prvič v stik z vodo in nevarnostmi, ki jih ta prinaša.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/cd/a/9/cda95361-ec76-409e-9a78-539165354654.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601045"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "17:50",
+      "cas_konec": "19:00",
+      "trajanje": "70 min",
+      "naslov_sl": "Attenborough in čudež pesmi",
+      "naslov_orig": "Attenborough's Wonder of Song",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2022",
+      "starostna_omejitev": "12+",
+      "opis": "Sir David Attenborough vzame pod drobnogled sedem najbolj izjemnih zvokov naravnega sveta in preuči njihov pomen v življenju teh živalskih vrst.\r\n\r\nSir David Attenborough prisluhne izjemnim zvokom naravnega sveta. Vabljeni na festival na prostem s pesmimi razmnoževanja in borbe za preživetje. Toda ali teh zvokov kmalu več ne bomo imeli priložnosti slišati?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/7/c/047cca3e-77aa-4a09-8c03-05efaf33c95b.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601029"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "19:00",
+      "cas_konec": "20:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S10E9 - Življenje pod ničlo: Strahu ni mogoče spremeniti",
+      "naslov_orig": "S10E9 - Life Below Zero: Can't Change the Fear",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Aljaščani pozdravijo spremembe, ko začne popuščati zimski ledeni objem na Arktiki.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601041"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "20:00",
+      "cas_konec": "21:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S8E9 - V divjini z Benom Foglom: Otok Erraid",
+      "naslov_orig": "S8E9 - Where the Wild Men Are with Ben Fogle: Isle of Erraid - Scottish Hebrides",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Ben odpotuje na edinstveni majhen otok v škotskih Hebridih, kjer sreča nekdanjega socialnega delavca Philipa, ki se je odločil za nov način življenja v majhni alternativni skupnosti.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a8/3/1/a831dc67-3760-4611-b742-73753eb9662e.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601030"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "21:00",
+      "cas_konec": "22:15",
+      "trajanje": "75 min",
+      "naslov_sl": "S1E5 - 5. epizoda",
+      "naslov_orig": "S1E5 - Evolution: The Horse",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "0+",
+      "opis": "Kako je konj postal tako hiter? Chris Packham raziskuje evolucijski razvoj mišic, srca in okončin, zaradi katerih je konj postal ena najbolj atletskih živali na svetu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d0/6/d/d06de02b-0200-4672-9320-8b47f71f8bf7.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601043"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "22:15",
+      "cas_konec": "23:25",
+      "trajanje": "70 min",
+      "naslov_sl": "S1E2 - Perzija: Zgodovina Irana",
+      "naslov_orig": "S1E2 - The Art of Persia",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "",
+      "opis": "Samira Ahmed razkriva, kako je Iranu kljub arabski osvojitvi Perzije uspelo ohraniti svoj edinstveni jezik in kulturo.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/e/c/61ecfc1f-c908-490b-a90b-2e920d1d3f95.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601032"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "23:25",
+      "cas_konec": "00:50",
+      "trajanje": "85 min",
+      "naslov_sl": "S1E1 - Svetovi vulkanov",
+      "naslov_orig": "S1E1 - Solar System: Volcano Worlds",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "0+",
+      "opis": "Profesor Brian Cox raziskuje planete in lune, prekrite z vulkani.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/57/2/3/57237667-8030-4dd9-8451-b7378f910722.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1191601034"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "00:35",
+      "cas_konec": "01:35",
+      "trajanje": "60 min",
+      "naslov_sl": "S10E13 - Življenje pod ničlo",
+      "naslov_orig": "S10E13 - Life Below Zero: Break Up Time is Wake Up Time",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Aljaščani se prebudijo iz dolge zime in nemudoma izkoristijo nove priložnosti za potovanje, lov in kmetovanje, pri tem pa se še kako zavedajo nevarnosti taljenja rek.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192283860"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "01:35",
+      "cas_konec": "02:35",
+      "trajanje": "60 min",
+      "naslov_sl": "S9E3 - 9. sezona,3. epizoda",
+      "naslov_orig": "S9E3 - Where the Wild Men Are with Ben Fogle: Greece",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2022",
+      "starostna_omejitev": "12+",
+      "opis": "Ben Fogle odpotuje na manj znani grški otok Andros, kjer obišče ustanoviteljico živalskega zavetišča Sandy, ki si je dom ustvarila na pobočju tamkajšnje najvišje gore.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/6/8/7d680bda-73d0-4fa6-addd-f5121dfa26d0.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192283869"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "02:35",
+      "cas_konec": "03:55",
+      "trajanje": "80 min",
+      "naslov_sl": "S1E3 - Epizoda 3",
+      "naslov_orig": "S1E3 - Scandinavia with Simon Reeve",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "12+",
+      "opis": "Na zadnji etapi svojega skandinavskega potovanja Simon potuje skozi čudovite borove gozdove Švedske do Københavna, zgodovinske prestolnice Danske.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/fa/7/9/fa7964f5-7382-4070-9275-38d0328de814.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192283863"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "03:55",
+      "cas_konec": "04:55",
+      "trajanje": "60 min",
+      "naslov_sl": "S1E8 - Epizoda 8",
+      "naslov_orig": "S1E8 - Hurricane Man: Typhoon Yutu, the Phillippines and Hurricane Willa, West Coast Mexico",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2019",
+      "starostna_omejitev": "12+",
+      "opis": "Josh se odpravi na bližnje srečanje s super tajfunom Yutu, ki velja za najhujšo nevihto leta 2018. Josh prispe na Filipine ravno v trenutku, ko začne tajfun podirati električne drogove.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/c1/0/e/c10e6fb4-3baa-4e4f-9348-cb721c98a65b.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192283851"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "04:55",
+      "cas_konec": "06:00",
+      "trajanje": "65 min",
+      "naslov_sl": "S11E5 - 5 epizoda",
+      "naslov_orig": "S11E5 - Where the Wild Men Are with Ben Fogle: Australia, NSW",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "12+",
+      "opis": "Ben odpotuje v gozdove severnega Novega Južnega Walesa, kjer spozna Jimmyja, ki se je v življenju soočil s številnimi tragedijami, vključno z izgubo bližnjih in naravnimi nesrečami.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/16/9/e/169e7890-0916-429b-ba03-6351ef347b89.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192283866"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "06:00",
+      "cas_konec": "07:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S9E3 - 9. sezona,3. epizoda",
+      "naslov_orig": "S9E3 - Where the Wild Men Are with Ben Fogle: Greece",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2022",
+      "starostna_omejitev": "12+",
+      "opis": "Ben Fogle odpotuje na manj znani grški otok Andros, kjer obišče ustanoviteljico živalskega zavetišča Sandy, ki si je dom ustvarila na pobočju tamkajšnje najvišje gore.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7d/6/8/7d680bda-73d0-4fa6-addd-f5121dfa26d0.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290965"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "07:00",
+      "cas_konec": "08:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S2E20 - Življenje pod ničlo: Konec dni",
+      "naslov_orig": "S2E20 - Life Below Zero: End of Days",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2014",
+      "starostna_omejitev": "",
+      "opis": "Prihajajoča zima prisili Aljaščane v premagovanje različnih ovir, da bi si zagotovili bogato sezono. Andy je na lovu, da bi si obnovil zalogo mesa, Sue pa se sooči s svojim največjim strahom.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/0e/3/8/0e388273-decd-4c2d-9c93-5414162f085d.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290966"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "08:00",
+      "cas_konec": "09:00",
+      "trajanje": "60 min",
+      "naslov_sl": "Razkritje Tutankamona: Skrivnosti mumije",
+      "naslov_orig": "Unwrapping King Tut: Secrets of the Mummy",
+      "kategorija": "Film",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "12+",
+      "opis": "Globoko v egiptovski puščavi britanski arheolog Howard Carter s svojo ekipo počasi odstranjuje povoje z mumije Tutankamona.\r\n\r\nGloboko v egiptovski puščavi britanski arheolog Howard Carter s svojo ekipo počasi odstranjuje povoje z mumije Tutankamona. Postopek traja šest dni. Izvirne fotografije in Carterjevi obsežni dnevniški zapisi oživljajo ta zgodovinski trenutek ob raziskovanju edine neoskrunjene kraljeve grobnice.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6d/5/2/6d52c5e2-dfac-4eb0-9f37-86b51a76f2a4.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290969"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "09:00",
+      "cas_konec": "10:10",
+      "trajanje": "70 min",
+      "naslov_sl": "S2E2 - Velike mačke 24/7",
+      "naslov_orig": "S2E2 - Big Cats 24/7: The Chase",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "",
+      "opis": "Vsiljivi samci se približujejo mladičem levjega tropa, dominantni samci pa so izginili.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/62/6/8/62680da8-8da0-4534-b2c2-7131f7256bae.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290959"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "10:10",
+      "cas_konec": "11:10",
+      "trajanje": "60 min",
+      "naslov_sl": "S4E8 - Nevarne poti: Maroko",
+      "naslov_orig": "S4E8 - World's Most Dangerous Roads: Morocco",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "",
+      "opis": "Komičarki Maisie Adam in Suzi Ruffell se zagotovo ne bi opisali kot ljubiteljici cest, saj sta za pridobitev vozniške izpita skupaj potrebovali kar 10 poskusov. Kljub temu se odpravita v Maroko.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/cd/d/3/cdd3808f-15d5-421d-8091-ca789216bfb8.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290967"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "11:10",
+      "cas_konec": "11:45",
+      "trajanje": "35 min",
+      "naslov_sl": "S2E2 - David Attenborough: Naravne skrivnosti: Oborožene živali",
+      "naslov_orig": "S2E2 - Natural Curiosities: Armoured Animals",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2013",
+      "starostna_omejitev": "",
+      "opis": "V tej epizodi o oklepnih živalih David raziskuje, kako so ježi in nosorogi razvili varovalno kožo. 2/10",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a5/b/3/a5b3bb10-a1d7-4e51-b129-f7595bac6139.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290962"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "11:45",
+      "cas_konec": "12:55",
+      "trajanje": "70 min",
+      "naslov_sl": "David Attenborough o pevskih čudesih",
+      "naslov_orig": "Attenborough's Wonder of Song",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2022",
+      "starostna_omejitev": "12+",
+      "opis": "Sir David Attenborough vzame pod drobnogled sedem najbolj izjemnih zvokov naravnega sveta in preuči njihov pomen v življenju teh živalskih vrst.\r\n\r\nSir David Attenborough prisluhne izjemnim zvokom naravnega sveta. Vabljeni na festival na prostem s pesmimi razmnoževanja in borbe za preživetje. Toda ali teh zvokov kmalu več ne bomo imeli priložnosti slišati?",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/04/7/c/047cca3e-77aa-4a09-8c03-05efaf33c95b.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290950"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "12:55",
+      "cas_konec": "14:00",
+      "trajanje": "65 min",
+      "naslov_sl": "S1E1 - Epizoda 1",
+      "naslov_orig": "S1E1 - Pompeii's Secret Underworld: A City of Extremes",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "12+",
+      "opis": "1. del. Pompeji so bili napredno središče starodavne civilizacije. Ali pač? Sveže odkrite sledi in namigi danes razkrivajo šokantno resnico. Pompeji so od nekdaj veljali za mirno in uspešno rimsko mesto, a v resnici je bilo to mesto žarišče nasilja, tekmovalnosti in izgredov.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d3/7/1/d371d1d1-6571-4a4d-842f-4b5bfc55b601.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290951"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "14:00",
+      "cas_konec": "15:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S6E7 - Življenje pod ničlo: Naučena lekcija",
+      "naslov_orig": "S6E7 - Life Below Zero: A Lesson Learned",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2017",
+      "starostna_omejitev": "12+",
+      "opis": "Ko temačna zima zajame celotno Arktiko, se morajo Aljaščani naučiti novih načinov za preživetje v njihovem okolju. Chip Hailstone nauči svojo hčerko Carol novih veščin za preživetje, medtem ko sta na lovu na majhno divjad.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290952"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "15:00",
+      "cas_konec": "15:55",
+      "trajanje": "55 min",
+      "naslov_sl": "S11E6 - 6 epizoda",
+      "naslov_orig": "S11E6 - Where the Wild Men Are with Ben Fogle: Italy",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "0+",
+      "opis": "Ben spozna duhovnika Johannesa v gorah Piemonta, ki živi samotno življenje, medtem ko izpolnjuje svoje duhovniške dolžnosti. Ben odkrije, da imata več skupnega, kot je pričakoval.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d7/3/2/d732c340-5b10-4345-afce-36c55aac2fcb.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290963"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "15:55",
+      "cas_konec": "16:55",
+      "trajanje": "60 min",
+      "naslov_sl": "S5E1 - Nevarne poti: Italija",
+      "naslov_orig": "S5E1 - World's Most Dangerous Roads: Italy",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "",
+      "opis": "Rhod Gilbert in kolegica komičarka Angela Barnes se podata na najbolj nevarne italijanske alpske ceste na Rhodovi prvi avanturi, odkar je prestal zdravljenje raka.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/52/c/f/52cfd636-c8f8-49a4-b9ca-d6e85a872d84.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290972"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "16:55",
+      "cas_konec": "18:00",
+      "trajanje": "65 min",
+      "naslov_sl": "S2E3 - Velike mačke 24/7",
+      "naslov_orig": "S2E3 - Big Cats 24/7: A Pride Divided",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2025",
+      "starostna_omejitev": "",
+      "opis": "Samice z mladiči morajo zaradi napadov vsiljivih levjih samcev znova poiskati svoj trop.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/38/e/9/38e92e8e-f70b-4827-8a3f-5c40b8ee7a2c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290964"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "18:00",
+      "cas_konec": "19:00",
+      "trajanje": "60 min",
+      "naslov_sl": "David Attenborough in jurska morska pošast",
+      "naslov_orig": "Attenborough and the Jurassic Sea Monster",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2024",
+      "starostna_omejitev": "12+",
+      "opis": "Pred 150 milijoni leti so dinozavri vladali na kopnem, medtem ko je v oceanih gospodarila skrivnostna morska pošast.\r\n\r\nDavid Attenborough vzame pod drobnogled odkritje vseh odkritij - velikansko prazgodovinsko lobanjo, ki so jo našli na obali Dorseta in pripada pliozavru, veliki morski pošasti, znani tudi kot morski tiranozaver.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/e/9/4fe99351-6621-4ebe-a6e4-d9d25da92213.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290953"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "19:00",
+      "cas_konec": "20:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S10E14 - Življenje pod ničlo: Breme posedovanja",
+      "naslov_orig": "S10E14 - Life Below Zero: The Burden of Possessions",
+      "kategorija": "Razvedrilni program",
+      "zanr": [
+        "resničnostna oddaja"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "",
+      "opis": "Temperature se dvigajo, medtem pa morajo Aljaščani poskrbeti za svoje preživetje na negostoljubni Arktiki.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4f/3/4/4f34e0dc-1d85-4ffa-83a0-e669c32d7d1c.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290970"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "20:00",
+      "cas_konec": "21:00",
+      "trajanje": "60 min",
+      "naslov_sl": "S9E4 - 9. sezona,4. epizoda",
+      "naslov_orig": "S9E4 - Where the Wild Men Are with Ben Fogle: Cornwall",
+      "kategorija": "Nadaljevanka/Nanizanka",
+      "zanr": [
+        "življenjski slog"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "12+",
+      "opis": "Tokrat se bomo Benu pridružili na skalnatih pečinah Cornwalla, kjer z družino živita energična Davina in Todd, ki sta mesto zamenjala za prazne travnike.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6d/5/d/6d5d59b0-2347-4b0a-9d0f-d495ff70aa55.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290954"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "21:00",
+      "cas_konec": "22:25",
+      "trajanje": "85 min",
+      "naslov_sl": "S1E1 - Popoln planet: Ognjeniki",
+      "naslov_orig": "S1E1 - A Perfect Planet: Volcano",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2021",
+      "starostna_omejitev": "12+",
+      "opis": "V prvem delu serije bomo izvedeli, da brez ognjenikov življenje na Zemlji sploh ne bi moglo nastati. Čeprav so ognjeniški izbruhi uničujoči, magma, ki priteče iz staljene sredice planeta, ustvarja novo kopno, ognjeniški pepel, bogat z minerali, pa rodovitno prst.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/93/1/0/931042f4-c9e0-4e67-b775-9c46dbfd918e.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290961"
+    },
+    {
+      "datum": "2026-12-17",
+      "dan": "Četrtek",
+      "cas": "22:25",
+      "cas_konec": "23:40",
+      "trajanje": "75 min",
+      "naslov_sl": "S1E3 - Perzija: Zgodovina Irana",
+      "naslov_orig": "S1E3 - The Art of Persia",
+      "kategorija": "Dokumentarni program",
+      "zanr": [
+        "dokumentarec"
+      ],
+      "leto": "2020",
+      "starostna_omejitev": "",
+      "opis": "V zadnji epizodi Samira Ahmed obišče razpadajoče ruševine starodavnega obzidanega mesta in se vrne v čas, ko se je Perzija soočila z največjo grožnjo v svoji zgodovini - Džingiskanom.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/09/6/a/096a7051-8360-4a08-b73a-809ec541a446.jpg",
+      "show_id": "CUP_IECOM_BBCEARTH_1192290957"
     }
   ]
 }
