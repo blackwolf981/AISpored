@@ -1,318 +1,10 @@
 {
   "kanal": "Eurosport 1",
   "ch_ext_id": "eurosport-1",
-  "posodobljeno": "2026-12-10 12:26",
-  "od": "2026-12-03",
-  "do": "2026-12-17",
+  "posodobljeno": "2026-12-11 12:26",
+  "od": "2026-12-04",
+  "do": "2026-12-18",
   "oddaje": [
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "00:30",
-      "cas_konec": "01:30",
-      "trajanje": "60 min",
-      "naslov_sl": "Biatlon (Ž): Sprint, Svetovni pokal IBU Kontiolahti, 2026/27",
-      "naslov_orig": "Biathlon: IBU Women's World Cup in Kontiolahti: Sprint",
-      "kategorija": "Šport",
-      "zanr": [
-        "biatlon"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Etapa svetovnega pokala v biatlonu za ženske v finskem Kontiolahtiju.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/50/9/f/509f88a8-23ee-4658-a132-f19fe0eb07aa.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1187755145",
-      "friendly_id": "biatlon_z_sprint_svetovni_pokal_ibu_kontiolahti_2026_27_d440d99e"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "01:30",
-      "cas_konec": "04:00",
-      "trajanje": "150 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/a/a/5faa7f13-7ede-49bc-a5cb-7130249d0e54.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1187755146",
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_54599d81"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "04:00",
-      "cas_konec": "05:00",
-      "trajanje": "60 min",
-      "naslov_sl": "Smučarski skoki (M): Svetovni pokal FIS, Ruka, 2026/27",
-      "naslov_orig": "Ski Jumping World Cup in Ruka (M): HS 142 | Day 1",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučarski skoki"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b4/b/9/b4b9f460-c780-4515-a66b-93d03a5e97a8.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1187755147",
-      "friendly_id": "smucarski_skoki_m_svetovni_pokal_fis_ruka_2026_27_8f252062"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "05:00",
-      "cas_konec": "06:30",
-      "trajanje": "90 min",
-      "naslov_sl": "Smučarski skoki (M): Svetovni pokal FIS, Ruka, 2026/27",
-      "naslov_orig": "Ski Jumping World Cup in Ruka (M): HS 142 | Day 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučarski skoki"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b4/b/9/b4b9f460-c780-4515-a66b-93d03a5e97a8.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1187755148",
-      "friendly_id": "smucarski_skoki_m_svetovni_pokal_fis_ruka_2026_27_94d63d45"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "06:30",
-      "cas_konec": "08:30",
-      "trajanje": "120 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/a/a/5faa7f13-7ede-49bc-a5cb-7130249d0e54.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1187755179",
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_2ba8a53c"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "08:30",
-      "cas_konec": "09:30",
-      "trajanje": "60 min",
-      "naslov_sl": "Smučarski tek (M/Ž): Klasični sprint, Svetovni pokal FIS, Ruka, 2026/27",
-      "naslov_orig": "Cross-country Skiing: World Cup in Ruka: Classic Sprint",
-      "kategorija": "Šport",
-      "zanr": [
-        "tek na smučeh"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Prenos otvoritve Svetovnega pokala v smučarskem teku v Ruki na Finskem.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2b/7/b/2b7b4a2b-394a-45fc-85c0-dd4240ef61b9.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418680",
-      "friendly_id": "smucarski_tek_m_z_klasicni_sprint_svetovni_pokal_fis_ruka_2026_27_53b82489"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "09:30",
-      "cas_konec": "10:15",
-      "trajanje": "45 min",
-      "naslov_sl": "Smučarski tek (M): 20 km skupinski start, prosti slog, Svetovni pokal FIS, Ruka, 2026/2027",
-      "naslov_orig": "Cross-country Skiing: Men's World Cup in Ruka: 20km Freestyle Mass Start",
-      "kategorija": "Šport",
-      "zanr": [
-        "tek na smučeh"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najboljše smučarje sveta v disciplini smučarski tek na svetovnem pokalu FIS na finskem smučišču Ruka.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2b/7/b/2b7b4a2b-394a-45fc-85c0-dd4240ef61b9.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418681",
-      "friendly_id": "smucarski_tek_m_20_km_skupinski_start_prosti_slog_svetovni_pokal_fis_ruka_2026_2027_46785510"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "10:15",
-      "cas_konec": "11:00",
-      "trajanje": "45 min",
-      "naslov_sl": "Smučarski tek (Ž): 20 km skupinski start, Svetovni pokal FIS v Ruki, 2026/27",
-      "naslov_orig": "Cross-Country Skiing: Women's World Cup in Ruka: 20km Freestyle Mass Start",
-      "kategorija": "Šport",
-      "zanr": [
-        "tek na smučeh"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/49/3/c/493ca291-810a-4811-991a-163eb6655557.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418682",
-      "friendly_id": "smucarski_tek_z_20_km_skupinski_start_svetovni_pokal_fis_v_ruki_2026_27_16daa864"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "11:00",
-      "cas_konec": "12:00",
-      "trajanje": "60 min",
-      "naslov_sl": "Jadranje: Sail GP vrhunci: Dubaj",
-      "naslov_orig": "Highlights SailGP",
-      "kategorija": "Šport",
-      "zanr": [
-        "šport"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/1f/4/e/1f4ef275-2b25-437a-8e74-99039d1bdc8d.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418683",
-      "friendly_id": "jadranje_sail_gp_vrhunci_dubaj_388da1c8"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "12:00",
-      "cas_konec": "14:00",
-      "trajanje": "120 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/a/a/5faa7f13-7ede-49bc-a5cb-7130249d0e54.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418684",
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_50274e51"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "14:00",
-      "cas_konec": "17:30",
-      "trajanje": "210 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/a/a/5faa7f13-7ede-49bc-a5cb-7130249d0e54.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418685",
-      "zivo": true,
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_8934a869"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "17:30",
-      "cas_konec": "18:45",
-      "trajanje": "75 min",
-      "naslov_sl": "Alpsko smučanje (M): Veleslalom, 2 vožnja, Svetovni pokal Copper Mountain, 2026/2027",
-      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Copper Mountain: Giant Slalom | Run 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/19/f/a/19fad49a-47ed-4fbf-880d-1065b347c332.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418686",
-      "friendly_id": "alpsko_smucanje_m_veleslalom_2_voznja_svetovni_pokal_copper_mountain_2026_2027_aee245fa"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "18:45",
-      "cas_konec": "20:30",
-      "trajanje": "105 min",
-      "naslov_sl": "Alpsko smučanje (M): Smuk, Svetovni pokal FIS Beaver Creek, 2026/27",
-      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Downhill",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/4/4/3c446606-4421-41eb-a8e4-58b8b8cde914.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418688",
-      "zivo": true,
-      "friendly_id": "alpsko_smucanje_m_smuk_svetovni_pokal_fis_beaver_creek_2026_27_278d301a"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "20:30",
-      "cas_konec": "23:30",
-      "trajanje": "180 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/a/a/5faa7f13-7ede-49bc-a5cb-7130249d0e54.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418689",
-      "zivo": true,
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_63a9f54f"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "23:30",
-      "cas_konec": "00:30",
-      "trajanje": "60 min",
-      "naslov_sl": "Konjeništvo: Svetovni pokal v preskakovanju ovir, Madrid",
-      "naslov_orig": "Equestrian: FEI Jumping World Cup in Madrid",
-      "kategorija": "Šport",
-      "zanr": [
-        "konjeništvo"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3f/7/e/3f7ee7d7-ade2-41c1-8f35-fc2e38fc0869.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1188418690",
-      "friendly_id": "konjenistvo_svetovni_pokal_v_preskakovanju_ovir_madrid_316fa6ff"
-    },
-    {
-      "datum": "2026-12-03",
-      "dan": "Četrtek",
-      "cas": "22:18",
-      "cas_konec": "00:28",
-      "trajanje": "130 min",
-      "naslov_sl": "Snooker: Prvenstvo Združenega kraljestva: 2. krog",
-      "naslov_orig": "Snooker: UK Championship: Round 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/34/a/e/34aeec92-1f74-4110-b828-b7a45739db97.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1193557730",
-      "zivo": true,
-      "friendly_id": "snooker_prvenstvo_zdruzenega_kraljestva_2_krog_c273e262"
-    },
     {
       "datum": "2026-12-04",
       "dan": "Petek",
@@ -661,316 +353,6 @@
       "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/93/a/5/93a5d980-f02f-45da-b7bf-5dc17ef935a9.jpg",
       "show_id": "CUP_IECOM_EUROSPORT_1188439025",
       "friendly_id": "alpsko_smucanje_m_smuk_svetovni_pokal_fis_beaver_creek_2026_27_a04b4e3e"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "00:00",
-      "cas_konec": "00:45",
-      "trajanje": "45 min",
-      "naslov_sl": "Alpsko smučanje (M): Superveleslalom, Svetovni pokal FIS Beaver Creek, 2026/27",
-      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Super-G",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/4/4/3c446606-4421-41eb-a8e4-58b8b8cde914.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208681",
-      "friendly_id": "alpsko_smucanje_m_superveleslalom_svetovni_pokal_fis_beaver_creek_2026_27_53c8cfc9"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "00:45",
-      "cas_konec": "01:30",
-      "trajanje": "45 min",
-      "naslov_sl": "Alpsko smučanje (M): Veleslalom, 2. vožnja, Svetovni pokal FIS Beaver Creek, 2026/2027",
-      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Giant Slalom, Run 2",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/4/4/3c446606-4421-41eb-a8e4-58b8b8cde914.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208682",
-      "friendly_id": "alpsko_smucanje_m_veleslalom_2_voznja_svetovni_pokal_fis_beaver_creek_2026_2027_92f5a4e3"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "01:30",
-      "cas_konec": "03:30",
-      "trajanje": "120 min",
-      "naslov_sl": "Snooker: Shoot Out: 1. krog, 2. dan",
-      "naslov_orig": "Snooker: Shoot Out: Round 1 | Day 2 | Evening Session",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208683",
-      "friendly_id": "snooker_shoot_out_1_krog_2_dan_0c677e7f"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "03:30",
-      "cas_konec": "05:00",
-      "trajanje": "90 min",
-      "naslov_sl": "Maraton v Valenciji",
-      "naslov_orig": "Athletics: Marathon Valencia",
-      "kategorija": "Šport",
-      "zanr": [
-        "atletika"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Maraton v Valencii poteka od leta 1981.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/96/3/c/963cdc71-3477-4641-bd2b-d810758caebe.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208684",
-      "friendly_id": "maraton_v_valenciji_25e21156"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "05:00",
-      "cas_konec": "07:00",
-      "trajanje": "120 min",
-      "naslov_sl": "Snooker: Shoot Out: 1. krog, 2. dan",
-      "naslov_orig": "Snooker: Shoot Out: Round 1 | Day 2 | Evening Session",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208685",
-      "friendly_id": "snooker_shoot_out_1_krog_2_dan_0098dd80"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "07:00",
-      "cas_konec": "07:50",
-      "trajanje": "50 min",
-      "naslov_sl": "Alpsko smučanje (M): Smuk, Svetovni pokal FIS Beaver Creek, 2026/27",
-      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Downhill",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/3c/4/4/3c446606-4421-41eb-a8e4-58b8b8cde914.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208670",
-      "friendly_id": "alpsko_smucanje_m_smuk_svetovni_pokal_fis_beaver_creek_2026_27_3933b91c"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "07:50",
-      "cas_konec": "08:50",
-      "trajanje": "60 min",
-      "naslov_sl": "Konjeništvo: Svetovni pokal v preskakovanju ovir FEI, La Coruna",
-      "naslov_orig": "Equestrian: FEI Jumping World Cup: A Coruña",
-      "kategorija": "Šport",
-      "zanr": [
-        "konjeništvo"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/14/6/7/14670607-7b04-4a42-a82e-539de5e4e346.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191208671",
-      "friendly_id": "konjenistvo_svetovni_pokal_v_preskakovanju_ovir_fei_la_coruna_3be3375c"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "08:50",
-      "cas_konec": "09:35",
-      "trajanje": "45 min",
-      "naslov_sl": "Nordijska kombinacija (Ž): Smučarski skoki, Svetovni pokal FIS, Val di Fiemme, 2026/27",
-      "naslov_orig": "Nordic Combined: FIS Women's World Cup in Val die Fiemme: HS 106",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte etapo nordijske kombinacije za ženske na svetovnem pokalu v italijanskem smučarskem središču Val di Fiemme.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b4/1/8/b418187b-3bd9-4c6d-9980-6d044619b114.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247453",
-      "zivo": true,
-      "friendly_id": "nordijska_kombinacija_z_smucarski_skoki_svetovni_pokal_fis_val_di_fiemme_2026_27_2cacebe5"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "09:35",
-      "cas_konec": "10:45",
-      "trajanje": "70 min",
-      "naslov_sl": "Nordijska kombinacija (M): Smučarski skoki, Val di Fiemme, 2026/27",
-      "naslov_orig": "Nordic Combined: FIS Men's World Cup in Val die Fiemme: HS 106",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/f1/9/0/f1906f2e-7e3e-4cbb-9346-bbd8526b6fd0.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247454",
-      "zivo": true,
-      "friendly_id": "nordijska_kombinacija_m_smucarski_skoki_val_di_fiemme_2026_27_3df36c67"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "10:45",
-      "cas_konec": "11:15",
-      "trajanje": "30 min",
-      "naslov_sl": "Smučanje prostega sloga: Smučarski kros, Svetovni pokal v Val Thorensu, 2026/2027",
-      "naslov_orig": "Freestyle Skiing: FIS World Cup in Val Thorens Men and Women: Ski Cross",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najboljše smučarje na svetu v disciplini smučanja prostega sloga na svetovnem pokalu FIS v Val Thorensu v Švici.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/87/d/c/87dc0bc4-922f-4a37-b35b-2d830f4b0c7d.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247455",
-      "friendly_id": "smucanje_prostega_sloga_smucarski_kros_svetovni_pokal_v_val_thorensu_2026_2027_2c096e69"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "11:15",
-      "cas_konec": "13:00",
-      "trajanje": "105 min",
-      "naslov_sl": "Smučanje prostega sloga: Smučarski kros, Svetovni pokal v Val Thorensu, 2026/2027",
-      "naslov_orig": "Freestyle Skiing: FIS World Cup in Val Thorens Men and Women: Ski Cross",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "Spremljajte najboljše smučarje na svetu v disciplini smučanja prostega sloga na svetovnem pokalu FIS v Val Thorensu v Švici.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/87/d/c/87dc0bc4-922f-4a37-b35b-2d830f4b0c7d.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247456",
-      "zivo": true,
-      "friendly_id": "smucanje_prostega_sloga_smucarski_kros_svetovni_pokal_v_val_thorensu_2026_2027_a1afdecc"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "13:00",
-      "cas_konec": "14:00",
-      "trajanje": "60 min",
-      "naslov_sl": "Snooker: Shoot Out: 1. krog, 2. dan",
-      "naslov_orig": "Snooker: Shoot Out: Round 1 | Day 2 | Evening Session",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247459",
-      "friendly_id": "snooker_shoot_out_1_krog_2_dan_5bc5d174"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "14:00",
-      "cas_konec": "18:00",
-      "trajanje": "240 min",
-      "naslov_sl": "Snooker: Shoot Out: 2. krog, 3. dan",
-      "naslov_orig": "Snooker: Shoot Out: Round 2 | Day 3 | Afternoon Session",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247460",
-      "zivo": true,
-      "friendly_id": "snooker_shoot_out_2_krog_3_dan_7ef35e39"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "18:00",
-      "cas_konec": "18:45",
-      "trajanje": "45 min",
-      "naslov_sl": "Umetnostno drsanje: Velika nagrada Kitajske: Prosti program, moški",
-      "naslov_orig": "ISU Grand Prix of Figure Skating: Cup of China: Men | Free Program",
-      "kategorija": "Šport",
-      "zanr": [
-        "drsanje"
-      ],
-      "leto": "0",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/4/8/5f48298e-7bea-4a7e-b84a-af46c33f862b.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247461",
-      "friendly_id": "umetnostno_drsanje_velika_nagrada_kitajske_prosti_program_moski_6f8a3f3a"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "18:45",
-      "cas_konec": "20:30",
-      "trajanje": "105 min",
-      "naslov_sl": "Alpsko smučanje (Ž): Smuk, Svetovni pokal FIS, Beaver Creek, 2026/2027",
-      "naslov_orig": "Alpine Skiing: Women's World Cup in Beaver Creek: Downhill | Day 1",
-      "kategorija": "Šport",
-      "zanr": [
-        "smučanje"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7e/0/0/7e007813-db36-450b-b7e8-76b2869fe352.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247462",
-      "zivo": true,
-      "friendly_id": "alpsko_smucanje_z_smuk_svetovni_pokal_fis_beaver_creek_2026_2027_5f2c1f36"
-    },
-    {
-      "datum": "2026-12-11",
-      "dan": "Petek",
-      "cas": "20:30",
-      "cas_konec": "00:00",
-      "trajanje": "210 min",
-      "naslov_sl": "Snooker: Shoot Out: 2. krog, 3. dan",
-      "naslov_orig": "Snooker: Shoot Out: Round 2 | Day 3 | Evening Session",
-      "kategorija": "Šport",
-      "zanr": [
-        "biljard"
-      ],
-      "leto": "2026",
-      "starostna_omejitev": "",
-      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
-      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
-      "show_id": "CUP_IECOM_EUROSPORT_1191247464",
-      "zivo": true,
-      "friendly_id": "snooker_shoot_out_2_krog_3_dan_60e69430"
     },
     {
       "datum": "2026-12-04",
@@ -5276,6 +4658,682 @@
       "show_id": "CUP_IECOM_EUROSPORT_1193654000",
       "zivo": true,
       "friendly_id": "snooker_odprto_prvenstvo_skotske_3_krog_24dfc708"
+    },
+    {
+      "datum": "2026-12-10",
+      "dan": "Četrtek",
+      "cas": "22:05",
+      "cas_konec": "00:10",
+      "trajanje": "125 min",
+      "naslov_sl": "Snooker: Shoot Out: 1. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 1 | Session 4",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d4/3/3/d43333ec-cb3a-49db-9feb-e29d55854b78.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195925348",
+      "zivo": true,
+      "friendly_id": "snooker_shoot_out_1_krog_3d2e5edd"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "00:10",
+      "cas_konec": "00:54",
+      "trajanje": "44 min",
+      "naslov_sl": "Alpsko smučanje (M): Superveleslalom, Svetovni pokal FIS Beaver Creek, 2026/27",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Super-G",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/71/4/5/71459ff1-c673-4a19-9ab6-aaf5e1444ceb.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191208681",
+      "friendly_id": "alpsko_smucanje_m_superveleslalom_svetovni_pokal_fis_beaver_creek_2026_27_230d9eaf"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "00:54",
+      "cas_konec": "01:30",
+      "trajanje": "36 min",
+      "naslov_sl": "Alpsko smučanje (M): Veleslalom, 2. vožnja, Svetovni pokal FIS Beaver Creek, 2026/2027",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Giant Slalom | Run 2",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/36/3/f/363fa4e1-2935-4e35-bedf-30e5f45f0803.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191208682",
+      "friendly_id": "alpsko_smucanje_m_veleslalom_2_voznja_svetovni_pokal_fis_beaver_creek_2026_2027_3553cd09"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "01:30",
+      "cas_konec": "03:31",
+      "trajanje": "121 min",
+      "naslov_sl": "Snooker: Shoot Out: 1. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 1 | Session 4",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d4/3/3/d43333ec-cb3a-49db-9feb-e29d55854b78.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195022465",
+      "friendly_id": "snooker_shoot_out_1_krog_069cdd1b"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "03:31",
+      "cas_konec": "05:00",
+      "trajanje": "89 min",
+      "naslov_sl": "Maraton v Valenciji",
+      "naslov_orig": "Athletics: Marathon Valencia",
+      "kategorija": "Šport",
+      "zanr": [
+        "atletika"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Maraton v Valencii poteka od leta 1981.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/96/3/c/963cdc71-3477-4641-bd2b-d810758caebe.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191208684",
+      "friendly_id": "maraton_v_valenciji_67f5b2ac"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "05:00",
+      "cas_konec": "06:59",
+      "trajanje": "119 min",
+      "naslov_sl": "Snooker: Shoot Out: 1. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 1 | Session 4",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d4/3/3/d43333ec-cb3a-49db-9feb-e29d55854b78.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195022466",
+      "friendly_id": "snooker_shoot_out_1_krog_d04ec7d9"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "06:59",
+      "cas_konec": "07:48",
+      "trajanje": "49 min",
+      "naslov_sl": "Alpsko smučanje (M): Smuk, Svetovni pokal FIS Beaver Creek, 2026/27",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Beaver Creek: Downhill",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najbolj razburljivo dogajanje in najboljše trenutke svetovnega pokala FIS v alpskem smučanju v znanem ameriškem smučišču Beaver Creek.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/6b/b/8/6bb8ecf6-67c7-4831-972c-5e92f8a311e9.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191208670",
+      "friendly_id": "alpsko_smucanje_m_smuk_svetovni_pokal_fis_beaver_creek_2026_27_02b420d1"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "07:48",
+      "cas_konec": "08:50",
+      "trajanje": "62 min",
+      "naslov_sl": "Konjeništvo: Svetovni pokal v preskakovanju ovir FEI, La Coruna",
+      "naslov_orig": "Equestrian: FEI Jumping World Cup: A Coruña",
+      "kategorija": "Šport",
+      "zanr": [
+        "konjeništvo"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/14/6/7/14670607-7b04-4a42-a82e-539de5e4e346.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191208671",
+      "friendly_id": "konjenistvo_svetovni_pokal_v_preskakovanju_ovir_fei_la_coruna_8a898c61"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "08:50",
+      "cas_konec": "09:35",
+      "trajanje": "45 min",
+      "naslov_sl": "Nordijska kombinacija (Ž): Smučarski skoki, Svetovni pokal FIS, Val di Fiemme, 2026/27",
+      "naslov_orig": "Cross-country Skiing: Women's World Cup: Tour de Ski in Val di Fiemme: HS 141",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najboljše smučarske tekačice, ko se bodo pomerile na tekmi svetovnega pokala v italijanskem Val di Fiemmeju.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9c/4/2/9c4298ef-f4a4-42b3-b04e-c47833c1f159.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195923695",
+      "zivo": true,
+      "friendly_id": "nordijska_kombinacija_z_smucarski_skoki_svetovni_pokal_fis_val_di_fiemme_2026_27_2cacebe5"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "09:35",
+      "cas_konec": "10:44",
+      "trajanje": "69 min",
+      "naslov_sl": "Nordijska kombinacija (M): HS 141, Val di Fiemme, 2026/27",
+      "naslov_orig": "Cross-country Skiing: Men's World Cup: Tour de Ski in Val di Fiemme: HS 141",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najboljše smučarske tekače, ko se bodo pomerili na tekmi svetovnega pokala v italijanskem Val di Fiemeju.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/9c/4/2/9c4298ef-f4a4-42b3-b04e-c47833c1f159.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195923696",
+      "zivo": true,
+      "friendly_id": "nordijska_kombinacija_m_hs_141_val_di_fiemme_2026_27_4e8a7f07"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "10:44",
+      "cas_konec": "11:15",
+      "trajanje": "31 min",
+      "naslov_sl": "Smučanje prostega sloga: Smučarski kros, Svetovni pokal v Val Thorensu, 2026/2027",
+      "naslov_orig": "Freestyle Skiing: FIS World Cup in Val Thorens Men and Women: Ski Cross",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najboljše smučarje na svetu v disciplini smučanja prostega sloga na svetovnem pokalu FIS v Val Thorensu v Švici.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/35/5/e/355e45cb-5940-41b0-bea6-e90f9bd7df70.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191247455",
+      "friendly_id": "smucanje_prostega_sloga_smucarski_kros_svetovni_pokal_v_val_thorensu_2026_2027_44eea125"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "11:15",
+      "cas_konec": "13:00",
+      "trajanje": "105 min",
+      "naslov_sl": "Smučanje prostega sloga: Smučarski kros, Svetovni pokal v Val Thorensu, 2026/2027",
+      "naslov_orig": "Freestyle Skiing: FIS World Cup in Val Thorens Men and Women: Ski Cross",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Spremljajte najboljše smučarje na svetu v disciplini smučanja prostega sloga na svetovnem pokalu FIS v Val Thorensu v Švici.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/35/5/e/355e45cb-5940-41b0-bea6-e90f9bd7df70.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1194678534",
+      "zivo": true,
+      "friendly_id": "smucanje_prostega_sloga_smucarski_kros_svetovni_pokal_v_val_thorensu_2026_2027_a1afdecc"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "13:00",
+      "cas_konec": "14:00",
+      "trajanje": "60 min",
+      "naslov_sl": "Snooker: Shoot Out: 1. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 1 | Session 4",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d4/3/3/d43333ec-cb3a-49db-9feb-e29d55854b78.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195022467",
+      "friendly_id": "snooker_shoot_out_1_krog_93e55b09"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "14:00",
+      "cas_konec": "18:00",
+      "trajanje": "240 min",
+      "naslov_sl": "Snooker: Shoot Out: 2. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 2 | Session 1",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/61/f/d/61fd76a7-9d02-43a4-af84-39251c070733.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195022468",
+      "zivo": true,
+      "friendly_id": "snooker_shoot_out_2_krog_1dc150ac"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "18:00",
+      "cas_konec": "18:45",
+      "trajanje": "45 min",
+      "naslov_sl": "Umetnostno drsanje (M/Ž): Velika nagrada, Moški, 2026",
+      "naslov_orig": "ISU Grand Prix of Figure Skating: Cup of China: Men | Free Program",
+      "kategorija": "Šport",
+      "zanr": [
+        "drsanje"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/5f/4/8/5f48298e-7bea-4a7e-b84a-af46c33f862b.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191247461",
+      "friendly_id": "umetnostno_drsanje_m_z_velika_nagrada_moski_2026_1afc9a74"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "18:45",
+      "cas_konec": "20:30",
+      "trajanje": "105 min",
+      "naslov_sl": "Alpsko smučanje (Ž): Smuk, Svetovni pokal FIS, Beaver Creek, 2026/2027",
+      "naslov_orig": "Alpine Skiing: Women's World Cup in Beaver Creek: Downhill | Day 1",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/19/f/a/19fad49a-47ed-4fbf-880d-1065b347c332.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1191247462",
+      "zivo": true,
+      "friendly_id": "alpsko_smucanje_z_smuk_svetovni_pokal_fis_beaver_creek_2026_2027_5f2c1f36"
+    },
+    {
+      "datum": "2026-12-11",
+      "dan": "Petek",
+      "cas": "20:30",
+      "cas_konec": "00:00",
+      "trajanje": "210 min",
+      "naslov_sl": "Snooker: Shoot Out: 2. krog",
+      "naslov_orig": "Snooker: Shoot Out: Round 2 | Session 2",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "\"Snooker Shoot Out\" je profesionalni uvrstitveni turnir v snookerju, ki se igra po posebnih pravilih.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/d4/3/3/d43333ec-cb3a-49db-9feb-e29d55854b78.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1195022469",
+      "zivo": true,
+      "friendly_id": "snooker_shoot_out_2_krog_ae5a7fd4"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "00:00",
+      "cas_konec": "00:45",
+      "trajanje": "45 min",
+      "naslov_sl": "Alpsko smučanje (M): Slalom. 1. vožnja, Svetovni pokal FIS Val d'Isere, 2026/27",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Val d'Isere: Slalom | Run 1",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Oglejte si etapo moškega svetovnega pokala v alpskem smučanju, ki poteka v francoskem Val d'Iseru.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/19/f/a/19fad49a-47ed-4fbf-880d-1065b347c332.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193654001",
+      "friendly_id": "alpsko_smucanje_m_slalom_1_voznja_svetovni_pokal_fis_val_disere_2026_27_ace76005"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "00:45",
+      "cas_konec": "01:30",
+      "trajanje": "45 min",
+      "naslov_sl": "Alpsko smučanje (M): Slalom, 2. vožnja, Svetovni pokal FIS Val d'Isere, 2026/27",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Val d'Isere: Slalom | Run 2",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Oglejte si etapo moškega svetovnega pokala v alpskem smučanju, ki poteka v francoskem Val d'Iseru.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b6/0/9/b6098605-1ebd-4fc3-9142-1d024a5e8b44.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193654002",
+      "friendly_id": "alpsko_smucanje_m_slalom_2_voznja_svetovni_pokal_fis_val_disere_2026_27_8709dc2a"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "01:30",
+      "cas_konec": "02:15",
+      "trajanje": "45 min",
+      "naslov_sl": "Smučarski tek (M): Sprint, Svetovni pokal v Davosu, 2026/27",
+      "naslov_orig": "Cross-country Skiing: World Cup in Davos: Freestyle Sprint",
+      "kategorija": "Šport",
+      "zanr": [
+        "tek na smučeh"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/2b/7/b/2b7b4a2b-394a-45fc-85c0-dd4240ef61b9.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193654003",
+      "friendly_id": "smucarski_tek_m_sprint_svetovni_pokal_v_davosu_2026_27_f938bf32"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "02:15",
+      "cas_konec": "03:00",
+      "trajanje": "45 min",
+      "naslov_sl": "Deskanje na snegu (M/Ž): Paralelni veleslalom,  Carezza",
+      "naslov_orig": "Snowboard: FIS World Cup in Carezza Men and Women: Parallel Giant Slalom",
+      "kategorija": "Šport",
+      "zanr": [
+        "deskanje na snegu"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/a5/c/f/a5cf4f63-f58c-4ee9-b244-5cb0a25ff044.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1194678607",
+      "friendly_id": "deskanje_na_snegu_m_z_paralelni_veleslalom__carezza_0fa61ef5"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "03:00",
+      "cas_konec": "05:00",
+      "trajanje": "120 min",
+      "naslov_sl": "Snooker: Odprto prvenstvo Škotske: 3. krog",
+      "naslov_orig": "Snooker: Scottish Open: Round 3",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekmovanje v snookerju na Škotskem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/d/0/dcd024c5-9569-4019-99e0-860f90f8d231.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193654004",
+      "friendly_id": "snooker_odprto_prvenstvo_skotske_3_krog_566b7428"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "05:00",
+      "cas_konec": "06:00",
+      "trajanje": "60 min",
+      "naslov_sl": "Triatlon: Svetovna turneja T100, Doha: Ženske",
+      "naslov_orig": "Triathlon: T100 World Tour Doha: Women",
+      "kategorija": "Šport",
+      "zanr": [
+        "ekstremni šport"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/e7/e/5/e7e56062-1912-4eb9-81da-6bf049c11b4d.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193654005",
+      "friendly_id": "triatlon_svetovna_turneja_t100_doha_zenske_fa57930a"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "06:00",
+      "cas_konec": "07:00",
+      "trajanje": "60 min",
+      "naslov_sl": "Triatlon: Svetovna turneja T100, Doha: Moški",
+      "naslov_orig": "Triathlon: T100 World Tour Doha: Men",
+      "kategorija": "Šport",
+      "zanr": [
+        "ekstremni šport"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/e7/e/5/e7e56062-1912-4eb9-81da-6bf049c11b4d.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193653953",
+      "friendly_id": "triatlon_svetovna_turneja_t100_doha_moski_06a6e6f3"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "07:00",
+      "cas_konec": "08:30",
+      "trajanje": "90 min",
+      "naslov_sl": "Alpsko smučanje (Ž): Superveleslalom, Svetovni pokal FIS, Beaver Creek, 2026/27",
+      "naslov_orig": "Alpine Skiing: Women's World Cup in Beaver Creek: Super-G",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/b0/2/3/b0234a0b-5fcc-47ae-bffb-9e88ea955adf.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193653954",
+      "friendly_id": "alpsko_smucanje_z_superveleslalom_svetovni_pokal_fis_beaver_creek_2026_27_2864bace"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "08:30",
+      "cas_konec": "09:30",
+      "trajanje": "60 min",
+      "naslov_sl": "Snooker: Odprto prvenstvo Škotske: 3. krog",
+      "naslov_orig": "Snooker: Scottish Open: Round 3",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekmovanje v snookerju na Škotskem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/d/0/dcd024c5-9569-4019-99e0-860f90f8d231.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706307",
+      "friendly_id": "snooker_odprto_prvenstvo_skotske_3_krog_21cb95ed"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "09:30",
+      "cas_konec": "10:15",
+      "trajanje": "45 min",
+      "naslov_sl": "Alpsko smučanje (M): Smuk, Svetovni pokal FIS Val Gardena, 2026/2027",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Val Gardena: Downhill",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekma svetovnega pokala v alpskem smučanju za moške.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/19/f/a/19fad49a-47ed-4fbf-880d-1065b347c332.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1194678601",
+      "friendly_id": "alpsko_smucanje_m_smuk_svetovni_pokal_fis_val_gardena_2026_2027_f35873f5"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "10:15",
+      "cas_konec": "11:45",
+      "trajanje": "90 min",
+      "naslov_sl": "Alpsko smučanje (Ž): Superveleslalom, Svetovni pokal FIS St. Moritz, 2026/27",
+      "naslov_orig": "FIS Alpine Skiing: Women's World Cup in St. Moritz: Super-G",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Oglejte si etapo ženskega svetovnega pokala v alpskem smučanju, ki poteka v švicarskem St. Moritzu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7e/0/0/7e007813-db36-450b-b7e8-76b2869fe352.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706309",
+      "zivo": true,
+      "friendly_id": "alpsko_smucanje_z_superveleslalom_svetovni_pokal_fis_st_moritz_2026_27_f483cad1"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "11:45",
+      "cas_konec": "14:00",
+      "trajanje": "135 min",
+      "naslov_sl": "Alpsko smučanje (M): Superveleslalom, Svetovni pokal FIS Val Gardena, 2026/2027",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Val Gardena: Super-G",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekma svetovnega pokala v alpskem smučanju za moške.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7e/0/0/7e007813-db36-450b-b7e8-76b2869fe352.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706310",
+      "zivo": true,
+      "friendly_id": "alpsko_smucanje_m_superveleslalom_svetovni_pokal_fis_val_gardena_2026_2027_8a733cd9"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "14:00",
+      "cas_konec": "17:30",
+      "trajanje": "210 min",
+      "naslov_sl": "Snooker: Odprto prvenstvo Škotske: Četrtfinale",
+      "naslov_orig": "Snooker: Scottish Open: Quarter-Final",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekmovanje v snookerju na Škotskem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/d/0/dcd024c5-9569-4019-99e0-860f90f8d231.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706312",
+      "zivo": true,
+      "friendly_id": "snooker_odprto_prvenstvo_skotske_cetrtfinale_4793dbd2"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "17:30",
+      "cas_konec": "18:30",
+      "trajanje": "60 min",
+      "naslov_sl": "Alpsko smučanje (M): Superveleslalom, Svetovni pokal FIS Val Gardena, 2026/2027",
+      "naslov_orig": "Alpine Skiing: FIS Men's World Cup in Val Gardena: Super-G",
+      "kategorija": "Šport",
+      "zanr": [
+        "smučanje"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekma svetovnega pokala v alpskem smučanju za moške.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/7e/0/0/7e007813-db36-450b-b7e8-76b2869fe352.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706313",
+      "friendly_id": "alpsko_smucanje_m_superveleslalom_svetovni_pokal_fis_val_gardena_2026_2027_d54cc161"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "18:30",
+      "cas_konec": "19:00",
+      "trajanje": "30 min",
+      "naslov_sl": "Kolesarstvo: Svetovno prvenstvo, e-športi: Kopenhagen, pregled",
+      "naslov_orig": "UCI Cycling Esports World Championships: Copenhagen, Review",
+      "kategorija": "Šport",
+      "zanr": [
+        ""
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Za ljubitelje kolesarstva in virtualnega sveta je tukaj šport, ki povezuje oboje: svetovno prvenstvo v e-kolesarjenju. Vabljeni k ogledu!",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/09/d/8/09d86a4b-195e-45d8-b56c-5132c493414f.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706314",
+      "friendly_id": "kolesarstvo_svetovno_prvenstvo_esporti_kopenhagen_pregled_0cbdb907"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "19:00",
+      "cas_konec": "20:00",
+      "trajanje": "60 min",
+      "naslov_sl": "Jadranje: Oceanska dirka Volvo: Napoved sezone 2027",
+      "naslov_orig": "Sailing: The Ocean Race: Season Preview 2027",
+      "kategorija": "Šport",
+      "zanr": [
+        "jadranje"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Ocean Race pogosto opisujejo kot najdaljšo dirko in enega najbolj ekstremnih športnih dogodkov na svetu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/4a/f/a/4afa8d3e-e3d3-4ed8-9765-aef712d4d3c8.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706315",
+      "friendly_id": "jadranje_oceanska_dirka_volvo_napoved_sezone_2027_251bca02"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "20:00",
+      "cas_konec": "23:30",
+      "trajanje": "210 min",
+      "naslov_sl": "Snooker: Odprto prvenstvo Škotske: Četrtfinale",
+      "naslov_orig": "Snooker: Scottish Open: Quarter-Final",
+      "kategorija": "Šport",
+      "zanr": [
+        "biljard"
+      ],
+      "leto": "2026",
+      "starostna_omejitev": "",
+      "opis": "Tekmovanje v snookerju na Škotskem.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/dc/d/0/dcd024c5-9569-4019-99e0-860f90f8d231.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706316",
+      "zivo": true,
+      "friendly_id": "snooker_odprto_prvenstvo_skotske_cetrtfinale_6f5b8692"
+    },
+    {
+      "datum": "2026-12-18",
+      "dan": "Petek",
+      "cas": "23:30",
+      "cas_konec": "00:30",
+      "trajanje": "60 min",
+      "naslov_sl": "Konjeništvo: Preskakovanje ovir, Rolex Grand Slam CHI Ženeva",
+      "naslov_orig": "Equestrianism: Grand Slam of Show Jumping Geneva",
+      "kategorija": "Šport",
+      "zanr": [
+        "konjeništvo"
+      ],
+      "leto": "0",
+      "starostna_omejitev": "",
+      "opis": "Prinašamo vam najboljše trenutke konjeniškega Grand Slama v Ženevi, najprestižnejšega dogodka v tem športu.",
+      "slika": "https://ngimg.siol.tv/sioltv/mtcmsprod/64/2/6/6426b7bb-7218-4168-af0b-65a59033a5dc.jpg",
+      "show_id": "CUP_IECOM_EUROSPORT_1193706317",
+      "friendly_id": "konjenistvo_preskakovanje_ovir_rolex_grand_slam_chi_zeneva_27510605"
     }
   ]
 }
